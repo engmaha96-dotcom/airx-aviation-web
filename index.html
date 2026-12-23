@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="artifact-type" content="narrative">
-  <meta name="design-style" content="vitals">
-  <title>AirX Aviation — মেডিকেল ট্যুরিজম ও এয়ার অ্যাম্বুলেন্স কনসালটেন্সি</title>
+  <title>AirX Aviation — মেডিকেল ও হলিডে ট্যুরিজম, এয়ার অ্যাম্বুলেন্স ও ভ্রমণ সহায়তা</title>
+  <link rel="icon" href="assets/airx-logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Figtree:wght@400;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -16,56 +15,64 @@
 
       /* Page and surfaces (Vitals) */
       --background: #ffffff;
-      --surface-container-low: #f1f7f8;
-      --surface-container: #e3f1f3;
-      --surface-container-high: #d5e9ec;
+      --surface-container-low: #f6f8fc;
+      --surface-container: #eef2f8;
+      --surface-container-high: #e2e8f2;
 
       /* Text */
-      --on-surface: #1b2b33;
-      --on-surface-variant: #46585f;
+      --on-surface: #0a192f;
+      --on-surface-variant: #52627a;
 
       /* Rules */
-      --outline: #7b9198;
-      --outline-variant: #d5e3e5;
+      --outline: #aab6c8;
+      --outline-variant: #e3e9f2;
 
       /* Accents */
       --primary: #1E3A8A;
       --primary-hover: #0A192F;
       --on-primary: #ffffff;
-      --primary-container: #e3f1f3;
-      --on-primary-container: #0a5560;
-      --secondary: #1d5e3a;
-      --tertiary: #2e7d4f;
+      --primary-container: #eef2ff;
+      --on-primary-container: #0a192f;
+      --action: #10B981;
+      --action-hover: #059669;
+      --action-ink: #065F46;
+      --action-glass: rgba(16, 185, 129, 0.16);
+      --action-border: rgba(16, 185, 129, 0.40);
+      --glass-surface: rgba(255, 255, 255, 0.45);
+      --glass-border: rgba(255, 255, 255, 0.65);
+      --glass-shadow: 0 8px 32px rgba(10, 25, 47, 0.06);
+      --secondary: #1E3A8A;
+      --tertiary: #1E3A8A;
       --error: #DC2626;
       --on-error: #ffffff;
 
       /* Data series */
-      --data-1: #0f7c8a;
-      --data-2: #2e7d4f;
-      --data-3: #b86e00;
-      --data-4: #5c5fb0;
-      --data-context: #b8c7ca;
+      --data-1: #1E3A8A;
+      --data-2: #0A192F;
+      --data-3: #DC2626;
+      --data-4: #52627a;
+      --data-context: #cbd5e1;
 
       /* Hospital Crest Accents */
-      --crest-gold: #8c6d2f;
-      --crest-navy: #0f3b70;
-      --crest-slate: #2f4149;
-      --crest-gold-soft: #9a7b38;
+      --crest-gold: #1E3A8A;
+      --crest-navy: #0A192F;
+      --crest-slate: #334155;
+      --crest-gold-soft: #52627a;
 
       /* Shared Semantic & Focus */
-      --positive: #2e7d4f;
-      --warning: #b86e00;
-      --focus: #0f7c8a;
+      --positive: #1E3A8A;
+      --warning: #1E3A8A;
+      --focus: #1E3A8A;
 
       /* Semantic Tints */
-      --positive-bg: color-mix(in srgb, var(--tertiary) 12%, var(--background));
-      --warning-bg: color-mix(in srgb, var(--warning) 12%, var(--background));
+      --positive-bg: color-mix(in srgb, var(--tertiary) 8%, var(--background));
+      --warning-bg: color-mix(in srgb, var(--warning) 8%, var(--background));
       --error-bg: color-mix(in srgb, var(--error) 10%, var(--background));
 
       /* Fonts */
-      --font-headline: 'Noto Sans Bengali', 'Figtree', 'Noto Sans Arabic', sans-serif;
-      --font-body: 'Noto Sans Bengali', 'Atkinson Hyperlegible', 'Noto Sans Arabic', sans-serif;
-      --font-label: 'Noto Sans Bengali', 'Figtree', 'Noto Sans Arabic', sans-serif;
+      --font-headline: 'Noto Sans Bengali', 'Figtree', sans-serif;
+      --font-body: 'Noto Sans Bengali', 'Atkinson Hyperlegible', sans-serif;
+      --font-label: 'Noto Sans Bengali', 'Figtree', sans-serif;
 
       /* Narrative Type Scale */
       --display-size: clamp(2.15rem, 1.35rem + 2.8vw, 3.35rem);
@@ -84,15 +91,15 @@
       --space-3xl: 5.5rem;
 
       /* Shape */
-      --rounded: 0.625rem;
-      --rounded-lg: 0.875rem;
+      --rounded: 1rem;
+      --rounded-lg: 1.5rem;
       --rounded-full: 9999px;
 
       /* Style effects */
-      --top-bar: 6px solid var(--primary);
-      --status-bar-width: 4px;
+      --top-bar: 0;
+      --status-bar-width: 1px;
       --card-border: 1px solid var(--outline-variant);
-      --card-lift: 0 1px 2px rgb(27 43 51 / 0.05), 0 6px 16px rgb(27 43 51 / 0.05);
+      --card-lift: 0 14px 36px rgb(10 25 47 / 0.08);
 
       /* Motion */
       --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -139,6 +146,9 @@
     .ambient-motion .plane-two { right: 5%; top: 58%; width: 120px; animation-delay: -9s; animation-duration: 34s; }
     .ambient-motion .globe { left: 68%; top: 12%; width: 220px; animation-delay: -14s; animation-duration: 40s; }
     .ambient-motion .ecg { left: 8%; bottom: 8%; width: 260px; animation-delay: -5s; animation-duration: 22s; }
+    .ambient-motion .flight-path { left: 31%; top: 43%; width: 360px; animation-delay: -11s; }
+    .ambient-motion .medical-cross { right: 9%; bottom: 11%; width: 84px; animation-delay: -17s; }
+    .ambient-motion .travel-kit { right: 28%; bottom: 20%; width: 150px; animation-delay: -7s; }
     @keyframes airx-drift {
       0% { transform: translate3d(-10px, 8px, 0) rotate(-2deg); }
       50% { transform: translate3d(18px, -12px, 0) rotate(1deg); }
@@ -154,6 +164,7 @@
       font-family: inherit;
       font-size: inherit;
     }
+    button, input, select, textarea { min-height: 44px; }
 
     a {
       color: var(--primary);
@@ -172,7 +183,7 @@
     /* Layout Container */
     .container {
       width: 100%;
-      max-width: 1220px;
+      max-width: 1280px;
       margin: 0 auto;
       padding-inline: var(--space-lg);
     }
@@ -222,7 +233,7 @@
       font-size: var(--label-size);
       font-weight: 600;
       cursor: pointer;
-      min-height: 36px;
+      min-height: 44px;
       transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
     }
     .phone-chip-btn:hover {
@@ -234,10 +245,13 @@
       display: inline-flex;
       align-items: center;
       gap: var(--space-xs);
-      background: var(--background);
-      border: var(--card-border);
+      background: var(--glass-surface);
+      border: 1px solid var(--glass-border);
       padding: var(--space-xs);
       border-radius: var(--rounded-full);
+      box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
     }
     .lang-btn {
       border: none;
@@ -249,48 +263,76 @@
       padding: var(--space-xs) var(--space-md);
       border-radius: var(--rounded-full);
       cursor: pointer;
-      min-height: 34px;
+      min-height: 44px;
       transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
     }
     .lang-btn[aria-pressed="true"] {
-      background: var(--primary);
-      color: var(--on-primary);
+      background: var(--action-glass);
+      color: var(--action-ink);
+      border: 1px solid var(--action-border);
     }
     .lang-btn:hover:not([aria-pressed="true"]) {
       background: var(--surface-container-low);
       color: var(--on-surface);
     }
+    .header-book-label-mobile { display: none; }
 
     /* Main Static Header */
     .site-header {
-      background: var(--background);
-      border-bottom: var(--card-border);
+      background: var(--glass-surface);
+      border-bottom: 1px solid var(--glass-border);
       padding-block: var(--space-md);
       position: sticky;
       top: 0;
       z-index: 100;
-      box-shadow: 0 2px 12px rgb(10 25 47 / 0.06);
+      box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
     }
-    .floating-contact {
-      position: fixed;
-      right: 18px;
-      bottom: 18px;
-      z-index: 120;
+    .brand-logo {
+      display: block;
+      width: auto;
+      height: 62px;
+      max-width: 44vw;
+      visibility: hidden;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+    .logo-ready .brand-logo { visibility: visible; }
+    .logo-missing .brand-logo { display: none; }
+    .brand-lockup.logo-ready .brand-name,
+    .footer-brand-lockup.logo-ready strong {
+      display: none;
+    }
+    .mobile-menu-toggle {
+      display: none;
+      width: 44px;
+      min-width: 44px;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 1px solid var(--outline-variant);
+      border-radius: 12px;
+      color: var(--on-surface);
+      background: var(--background);
+      cursor: pointer;
+    }
+    .hamburger-lines {
       display: grid;
-      gap: 8px;
+      gap: 5px;
+      width: 20px;
     }
-    .floating-contact a {
-      width: 54px;
-      height: 54px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      color: #fff;
-      background: #DC2626;
-      box-shadow: 0 10px 30px rgb(10 25 47 / 0.18);
-      text-decoration: none;
+    .hamburger-lines span {
+      display: block;
+      height: 2px;
+      border-radius: 2px;
+      background: currentColor;
+      transition: transform var(--dur-short) var(--ease-out), opacity var(--dur-short) var(--ease-out);
     }
-    .floating-contact a:first-child { background: #1E3A8A; }
+    .site-header.menu-open .hamburger-lines span:first-child { transform: translateY(7px) rotate(45deg); }
+    .site-header.menu-open .hamburger-lines span:nth-child(2) { opacity: 0; }
+    .site-header.menu-open .hamburger-lines span:last-child { transform: translateY(-7px) rotate(-45deg); }
     .header-inner {
       display: flex;
       flex-wrap: wrap;
@@ -363,11 +405,15 @@
     }
     .btn:active { transform: translateY(1px); }
     .btn-primary {
-      background: var(--primary);
-      color: var(--on-primary);
+      background: var(--action-glass);
+      color: var(--action-ink);
+      border-color: var(--action-border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
     }
     .btn-primary:hover {
-      background: var(--primary-hover);
+      background: color-mix(in srgb, var(--action-hover) 24%, white);
+      color: var(--action-ink);
       box-shadow: var(--card-lift);
     }
     .btn-secondary {
@@ -534,6 +580,15 @@
       display: grid;
       gap: var(--space-md);
     }
+    .hero-booking-panel {
+      display: grid;
+      gap: var(--space-sm);
+      min-width: 0;
+    }
+    .hero-booking-panel .section-header { margin-bottom: var(--space-sm); }
+    .hero-booking-panel .section-title { font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem); }
+    .hero-booking-panel .section-lede { font-size: 0.94rem; line-height: 1.5; }
+    .hero-booking-panel .form-card { padding: var(--space-lg); }
     .dispatch-panel {
       background: var(--background);
       border: var(--card-border);
@@ -638,9 +693,9 @@
       gap: var(--space-sm);
     }
     .filter-pill {
-      background: var(--background);
+      background: var(--glass-surface);
       color: var(--on-surface-variant);
-      border: var(--card-border);
+      border: 1px solid var(--glass-border);
       border-radius: var(--rounded-full);
       padding: var(--space-xs) var(--space-md);
       min-height: 40px;
@@ -649,15 +704,18 @@
       font-size: 0.9rem;
       cursor: pointer;
       transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+      box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
     }
     .filter-pill:hover {
       background: var(--surface-container-low);
       color: var(--on-surface);
     }
     .filter-pill[aria-pressed="true"] {
-      background: var(--primary);
-      color: var(--on-primary);
-      border-color: var(--primary);
+      background: rgba(30, 58, 138, 0.12);
+      color: var(--primary);
+      border-color: var(--glass-border);
     }
 
     /* Services Grid */
@@ -1172,56 +1230,421 @@
       color: var(--on-surface-variant);
     }
 
-    /* Toast feedback */
-    .toast-banner {
-      position: fixed;
-      bottom: var(--space-lg);
-      inset-inline-end: var(--space-lg);
-      background: var(--on-surface);
-      color: var(--background);
-      padding: var(--space-sm) var(--space-lg);
-      border-radius: var(--rounded);
-      box-shadow: var(--card-lift);
-      font-size: 0.92rem;
-      font-weight: 600;
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(10px);
-      transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
-      z-index: 50;
-    }
-    .toast-banner.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
     .hidden-card {
       display: none !important;
     }
 
+    body {
+      background: linear-gradient(135deg, #f4f9f7 0%, #eef6f4 46%, #ffffff 100%);
+      background-attachment: fixed;
+    }
+    .ambient-motion { opacity: 0.1; }
+    .utility-strip { background: transparent; }
+    .site-header {
+      background: var(--glass-surface);
+      border-bottom-color: var(--glass-border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: var(--glass-shadow);
+    }
+    .nav-link { border-bottom-width: 2px; }
+    .hero-band {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.14));
+      padding-block: clamp(3rem, 7vw, 6rem) var(--space-2xl);
+    }
+    .hero-grid { align-items: center; gap: clamp(2rem, 5vw, 5rem); }
+    .hero-en-title {
+      max-width: 13ch;
+      margin-top: 0;
+      font-family: 'Figtree', 'Noto Sans Bengali', sans-serif;
+      font-size: clamp(2.8rem, 1.9rem + 4vw, 5rem);
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+    }
+    .hero-bn-subtitle { color: var(--primary); }
+    .hero-actions { margin-top: var(--space-lg); }
+    .sacred-callout,
+    .dispatch-panel,
+    .hospital-spotlight,
+    .journey-detail-panel,
+    .form-card,
+    .desk-card,
+    .status-card,
+    .service-card,
+    .hospital-card,
+    .package-card,
+    .story-card,
+    .journey-card {
+      border: 1px solid var(--glass-border);
+      border-radius: var(--rounded-lg);
+      background: var(--glass-surface);
+      box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .sacred-callout { background: var(--surface-container-low); }
+    .dispatch-panel,
+    .form-card,
+    .journey-detail-panel { box-shadow: var(--card-lift); }
+    .btn-secondary,
+    .btn-subtle {
+      background: var(--glass-surface);
+      border-color: var(--glass-border);
+      box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .btn-secondary { color: var(--primary); }
+    .btn-subtle { color: var(--on-surface); }
+    .corridor-svg-wrap,
+    .spec-item { border-radius: var(--rounded); }
+    .status-card { padding: var(--space-lg); box-shadow: 0 8px 24px rgb(10 25 47 / 0.04); }
+    .status-card[data-status="ok"] { border-left-color: var(--outline-variant); }
+    .services-grid { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+    .service-card,
+    .hospital-card,
+    .package-card,
+    .story-card {
+      box-shadow: 0 8px 24px rgb(10 25 47 / 0.045);
+      transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+    }
+    .service-card:hover,
+    .hospital-card:hover,
+    .package-card:hover,
+    .story-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--card-lift);
+    }
+    .service-card[data-priority="urgent"] { border-left-color: var(--error); }
+    .service-footer { border-top-color: var(--outline-variant); }
+    .filter-pill { min-height: 44px; }
+    .input-control { border-radius: 0.9rem; }
+    .hospital-card.selected {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 12%, transparent), var(--card-lift);
+    }
+    .hospital-spotlight { padding: clamp(1.25rem, 3vw, 2rem); }
+    .three-step-journey {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+      position: relative;
+    }
+    .journey-card {
+      position: relative;
+      min-height: 210px;
+      padding: clamp(1.25rem, 2.5vw, 2rem);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--rounded-lg);
+      background: var(--glass-surface);
+      box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .journey-card:nth-child(2) { transform: translateY(18px); }
+    .journey-card:nth-child(3) { border-color: color-mix(in srgb, var(--error) 30%, var(--outline-variant)); }
+    .journey-card-number {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      margin-bottom: var(--space-lg);
+      border-radius: 14px;
+      background: var(--primary-container);
+      color: var(--primary);
+      font-weight: 800;
+    }
+    .journey-card:nth-child(3) .journey-card-number { background: var(--error-bg); color: var(--error); }
+    .journey-card h3 { margin: 0 0 var(--space-sm); font-size: 1.25rem; line-height: 1.3; }
+    .journey-card p { margin: 0; color: var(--on-surface-variant); }
+    .package-card { border-left-color: var(--primary); }
+    .story-author-row { border-top-color: var(--outline-variant); }
+    .booking-grid { grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr); }
+    .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .field-error { min-height: 1.2em; color: var(--error); font-size: var(--label-size); }
+    .input-control[aria-invalid="true"] { border-color: var(--error); }
+    .privacy-note {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+    }
+    .form-actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-lg); }
+    .form-actions .btn { flex: 1 1 190px; }
+    .form-status-banner {
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+    }
+    .desk-card { padding: var(--space-lg); }
+    .contact-cta-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: var(--space-lg);
+      padding: clamp(1.25rem, 3vw, 2rem);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--rounded-lg);
+      background: var(--glass-surface);
+      box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .contact-cta-card .section-title { margin-bottom: var(--space-xs); }
+    .contact-cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .contact-cta-actions .btn { min-width: 150px; }
+    .site-footer { background: var(--surface-container-low); border-top: 1px solid var(--outline-variant); }
+    .footer-list a { color: var(--on-surface-variant); }
+    .floating-contact {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 120;
+      display: flex;
+      gap: 8px;
+      padding: 8px;
+      border: 1px solid var(--glass-border);
+      border-radius: 999px;
+      background: var(--glass-surface);
+      box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .floating-contact a {
+      width: auto;
+      min-height: 48px;
+      padding-inline: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid var(--action-border);
+      border-radius: 999px;
+      background: var(--action-glass);
+      color: var(--action-ink);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .floating-contact a:first-child,
+    .floating-contact a.dock-call {
+      background: var(--action-glass);
+      color: var(--action-ink);
+      border-color: var(--action-border);
+    }
+    .floating-contact a:hover {
+      transform: translateY(-2px);
+      background: color-mix(in srgb, var(--action-hover) 24%, white);
+      box-shadow: var(--card-lift);
+    }
+    .mobile-action-bar { display: none; }
+    .reveal { opacity: 1; transform: none; }
+    .motion-ready .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      filter: blur(3px);
+      transition: opacity 520ms var(--ease-out), transform 520ms var(--ease-out), filter 520ms var(--ease-out);
+    }
+    .motion-ready .reveal.is-visible { opacity: 1; transform: none; filter: none; }
+    section[id] { scroll-margin-top: 100px; }
+
     /* Responsive Breakpoints */
     @media (max-width: 960px) {
       .hero-grid,
-      .journey-grid,
       .booking-grid,
       .footer-grid {
         grid-template-columns: minmax(0, 1fr);
       }
+      .hero-grid { align-items: start; }
+      .booking-grid { gap: var(--space-lg); }
+      .contact-cta-card { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    @media (max-width: 767px) {
+      .utility-strip { display: none; }
+      .site-header { padding-block: var(--space-sm); }
+      .header-inner {
+        flex-wrap: nowrap;
+        gap: 4px;
+      }
+      .brand-lockup {
+        flex: 1 1 auto;
+        min-width: 0;
+        gap: var(--space-xs);
+      }
+      .brand-logo {
+        height: 54px;
+        max-width: 42vw;
+        min-width: 0;
+      }
+      .brand-tagline { display: none; }
+      .brand-lockup.logo-ready .brand-text-wrap { display: none; }
+      .brand-lockup.logo-missing .brand-text-wrap { display: flex; }
+      .brand-lockup.logo-missing .brand-name { display: block; font-size: 1rem; }
+      .lang-switcher {
+        flex: 0 0 auto;
+        margin-inline-start: 0;
+        gap: 0;
+        padding: 2px;
+      }
+      .lang-btn { min-width: 40px; padding-inline: 6px; }
+      .floating-contact { display: none; }
+      .header-book-action {
+        display: inline-flex;
+        flex: 0 0 auto;
+        align-items: center;
+        gap: 0;
+        min-height: 44px;
+        margin-inline-start: auto;
+        padding-inline: 8px;
+        font-size: 0.73rem;
+        white-space: nowrap;
+      }
+      .header-book-action i { display: none; }
+      .header-book-label { display: none; }
+      .header-book-label-mobile { display: inline; }
+      .mobile-menu-toggle { display: inline-flex; flex: 0 0 44px; }
+      .main-nav {
+        position: absolute;
+        inset-inline: 0;
+        top: 100%;
+        z-index: 101;
+        display: grid;
+        gap: 2px;
+        width: auto;
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 var(--space-md);
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-8px);
+        background: rgba(248, 253, 251, 0.94);
+        border-bottom: 1px solid rgba(16, 185, 129, 0.25);
+        box-shadow: 0 18px 40px rgba(10, 25, 47, 0.16);
+        backdrop-filter: blur(24px);
+        -webkit-backdrop-filter: blur(24px);
+        pointer-events: none;
+        transition: max-height var(--dur-short) var(--ease-out), padding var(--dur-short) var(--ease-out), opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out), visibility var(--dur-short);
+      }
+      .site-header.menu-open .main-nav {
+        max-height: calc(100dvh - 64px);
+        overflow-y: auto;
+        padding-block: var(--space-sm);
+        visibility: visible;
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+      }
+      .nav-link {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: var(--space-sm) var(--space-md);
+        border: 0;
+        border-radius: 12px;
+        color: #0A192F;
+        font-weight: 700;
+      }
+      .nav-link:hover,
+      .nav-link.active {
+        background: var(--surface-container-low);
+        border-color: transparent;
+      }
+      .service-card,
+      .hospital-card {
+        padding: 1rem;
+        border-radius: 14px;
+      }
+      .mobile-action-bar {
+        position: fixed;
+        inset-inline: 0;
+        bottom: 0;
+        z-index: 120;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 6px;
+        min-height: 52px;
+        padding: 6px 12px calc(6px + env(safe-area-inset-bottom));
+        border: 1px solid var(--glass-border);
+        border-bottom: 0;
+        border-radius: 16px 16px 0 0;
+        background: rgba(255, 255, 255, 0.92);
+        box-shadow: var(--glass-shadow);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .mobile-action-bar a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        min-width: 0;
+        min-height: 44px;
+        padding-inline: 4px;
+        border: 1px solid var(--action-border);
+        border-radius: 999px;
+        color: var(--action-ink);
+        background: var(--action-glass);
+        font-family: var(--font-label);
+        font-size: 0.74rem;
+        font-weight: 700;
+        line-height: 1.15;
+        text-align: center;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .mobile-action-bar .mobile-call {
+        color: var(--action-ink);
+        background: var(--action-glass);
+        border-color: var(--action-border);
+      }
+      .mobile-action-bar a i { width: 16px; height: 16px; flex: 0 0 16px; }
+      body { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+      section[id] { scroll-margin-top: 80px; }
     }
 
     @media (max-width: 640px) {
       .container {
         padding-inline: var(--space-md);
       }
+
       .form-grid,
       .spec-list {
         grid-template-columns: minmax(0, 1fr);
       }
-      .main-nav {
-        gap: var(--space-sm);
-      }
       .band, .hero-band {
         padding-block: var(--space-xl);
+      }
+      .three-step-journey { grid-template-columns: 1fr; }
+      .journey-card { min-height: 0; }
+      .journey-card:nth-child(2) { transform: none; }
+      .hero-actions .btn { width: 100%; }
+      .form-actions { flex-direction: column; }
+      .form-actions .btn { width: 100%; }
+      .footer-bottom { align-items: flex-start; }
+      .contact-cta-actions { flex-direction: column; }
+      .contact-cta-actions .btn { width: 100%; }
+    }
+
+    @media (max-width: 767px) {
+      .ambient-motion { opacity: 0.08; }
+      .ambient-motion .globe { width: 150px; }
+      .ambient-motion .ecg { width: 180px; }
+      .ambient-motion .flight-path { left: 24%; top: 34%; width: 260px; }
+      .ambient-motion .travel-kit { right: 8%; bottom: 18%; width: 110px; }
+      .ambient-motion .medical-cross { right: 8%; bottom: 8%; width: 64px; }
+      .mobile-action-bar a:hover {
+        background: color-mix(in srgb, var(--action-hover) 24%, white);
       }
     }
 
@@ -1231,24 +1654,47 @@
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
       }
+      .motion-ready .reveal { opacity: 1; transform: none; filter: none; }
     }
   </style>
 </head>
 <body>
+  <!-- THESIS: Make medical and holiday travel feel like one clearly coordinated international journey.
+       OWN-WORLD: Mint-tinted white, ink navy and crimson, soft emerald actions, translucent glass cards, and pencil-line flight and health sketches.
+       STORY: Compare travel and medical support, explore partner hospitals, then contact the Dhaka office.
+       FIRST VIEWPORT: A shared medical-and-tourism promise and clear actions beside the route-and-support card.
+       FORM: A minimal request with instant phone validation and explicit WhatsApp or email handoff. -->
   <div class="ambient-motion" aria-hidden="true">
     <svg class="globe" viewBox="0 0 220 220" fill="none">
-      <circle cx="110" cy="110" r="82" stroke="#1E3A8A" stroke-width="2" stroke-dasharray="7 8"/>
-      <ellipse cx="110" cy="110" rx="38" ry="82" stroke="#1E3A8A" stroke-width="2"/>
-      <path d="M28 110h164M48 70h124M48 150h124" stroke="#1E3A8A" stroke-width="2"/>
+      <circle cx="110" cy="110" r="82" stroke="#1E3A8A" stroke-width="1.5" stroke-dasharray="4 5"/>
+      <ellipse cx="110" cy="110" rx="38" ry="82" stroke="#1E3A8A" stroke-width="1.5"/>
+      <path d="M28 110h164M48 70h124M48 150h124M75 54l14 8 4 15-12 8-7 18 12 9-4 15-13 4-6 15M145 48l-8 12 11 11 13-2 9 10-7 14-17 2-6 14 9 12-4 16"
+        stroke="#1E3A8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
     </svg>
-    <svg class="plane-one" viewBox="0 0 160 70" fill="#1E3A8A">
-      <path d="M151 31c-2-4-8-6-13-5l-45 8-42-30-9 2 28 34-39 8-12-9-7 2 14 17 49-8 62-9c8-1 16-5 14-10z"/>
+    <svg class="plane-one" viewBox="0 0 160 70" fill="none">
+      <path d="M151 31c-2-4-8-6-13-5l-45 8-42-30-9 2 28 34-39 8-12-9-7 2 14 17 49-8 62-9c8-1 16-5 14-10z"
+        stroke="#1E3A8A" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 3"/>
     </svg>
-    <svg class="plane-two" viewBox="0 0 160 70" fill="#DC2626">
-      <path d="M151 31c-2-4-8-6-13-5l-45 8-42-30-9 2 28 34-39 8-12-9-7 2 14 17 49-8 62-9c8-1 16-5 14-10z"/>
+    <svg class="plane-two" viewBox="0 0 160 70" fill="none">
+      <path d="M151 31c-2-4-8-6-13-5l-45 8-42-30-9 2 28 34-39 8-12-9-7 2 14 17 49-8 62-9c8-1 16-5 14-10z"
+        stroke="#DC2626" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 3"/>
     </svg>
     <svg class="ecg" viewBox="0 0 260 70" fill="none">
-      <path d="M2 40h50l12-22 18 44 20-48 16 26h38l10-15 12 15h80" stroke="#DC2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2 40h50l12-22 18 44 20-48 16 26h38l10-15 12 15h80" stroke="#DC2626" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+    </svg>
+    <svg class="flight-path" viewBox="0 0 420 180" fill="none">
+      <path d="M22 138C88 128 90 43 171 48s84 82 150 56 48-72 78-78" stroke="#1E3A8A" stroke-width="1.5" stroke-dasharray="3 7" stroke-linecap="round"/>
+      <circle cx="22" cy="138" r="5" stroke="#1E3A8A" stroke-width="1.5" stroke-dasharray="2 2"/>
+      <circle cx="399" cy="26" r="5" stroke="#1E3A8A" stroke-width="1.5" stroke-dasharray="2 2"/>
+      <path d="m202 41 13 6-13 6 3-6-3-6Z" fill="#1E3A8A"/>
+    </svg>
+    <svg class="medical-cross" viewBox="0 0 100 100" fill="none">
+      <path d="M38 12h24v26h26v24H62v26H38V62H12V38h26V12Z" stroke="#DC2626" stroke-width="1.7" stroke-dasharray="4 3" stroke-linejoin="round"/>
+      <path d="M17 51h18l7-12 10 24 9-18 7 6h15" stroke="#1E3A8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <svg class="travel-kit" viewBox="0 0 180 120" fill="none">
+      <circle cx="45" cy="60" r="34" stroke="#1E3A8A" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path d="m45 35 7 23-7 27-7-27 7-23ZM22 60h46M126 43v-9a9 9 0 0 1 9-9h15a9 9 0 0 1 9 9v9m-45 0h72v52h-72zM133 43v52m22-52v52" stroke="#1E3A8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
     </svg>
   </div>
   <!-- Top Utility Bar -->
@@ -1268,10 +1714,6 @@
           <span>+88 01922 330088</span>
         </a>
       </div>
-      <div class="lang-switcher" role="group" aria-label="Language selection">
-        <button type="button" class="lang-btn" id="lang-bn" aria-pressed="true" onclick="setLanguage('bn')">বাংলা</button>
-        <button type="button" class="lang-btn" id="lang-en" aria-pressed="false" onclick="setLanguage('en')">EN</button>
-      </div>
     </div>
   </div>
 
@@ -1279,31 +1721,34 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand-lockup" id="top">
-        <svg width="46" height="46" viewBox="0 0 46 46" fill="none" aria-hidden="true">
-          <rect width="46" height="46" rx="10" fill="var(--primary)"/>
-          <path d="M12 29L23 11L34 29H28.5L23 19.8L17.5 29H12Z" fill="var(--on-primary)"/>
-          <path d="M20.5 26H25.5V31H20.5V26Z" fill="var(--surface-container)"/>
-          <path d="M18 28.5H28V31.5H18V28.5Z" fill="var(--surface-container)"/>
-        </svg>
+        <img class="brand-logo" src="assets/airx-logo.jpg" alt="AirX Aviation logo">
         <span class="brand-text-wrap">
           <span class="brand-name">AirX Aviation</span>
           <span class="brand-tagline">Fly Beyond Boundaries</span>
         </span>
       </a>
 
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#services-section" class="nav-link" data-i18n="navServices">সেবা সমূহ</a>
-        <a href="#hospitals-section" class="nav-link" data-i18n="navHospitals">হাসপাতাল হাব</a>
-        <a href="#journey-section" class="nav-link" data-i18n="navJourney">পেশেন্ট জার্নি</a>
-        <a href="#packages-section" class="nav-link" data-i18n="navPackages">হেলথ প্যাকেজ</a>
-        <a href="#stories-section" class="nav-link" data-i18n="navStories">পেশেন্ট স্টোরিজ</a>
-        <a href="#contact-footer" class="nav-link" data-i18n="navContact">যোগাযোগ</a>
-      </nav>
-
-      <a href="#booking-section" class="btn btn-primary">
+      <a href="#booking-section" class="btn btn-primary header-book-action">
         <i data-lucide="calendar-plus" aria-hidden="true"></i>
-        <span data-i18n="bookBtn">Book Appointment</span>
+        <span class="header-book-label" data-i18n="bookBtn">Book Appointment</span>
+        <span class="header-book-label-mobile" data-i18n="bookNowCompact">বুক করুন</span>
       </a>
+      <div class="lang-switcher" role="group" aria-label="Language selection" data-i18n-aria-label="languageSelection">
+        <button type="button" class="lang-btn" id="lang-bn" aria-pressed="true" onclick="setLanguage('bn')">বাংলা</button>
+        <button type="button" class="lang-btn" id="lang-en" aria-pressed="false" onclick="setLanguage('en')">EN</button>
+      </div>
+
+      <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="মেনু খুলুন" data-i18n-aria-label="menuOpenLabel" aria-expanded="false" aria-controls="primary-navigation" onclick="toggleMobileMenu()">
+        <span class="hamburger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <nav id="primary-navigation" class="main-nav" aria-label="Primary navigation" data-i18n-aria-label="primaryNavigation">
+        <a href="#services-section" class="nav-link" data-i18n="navServices" onclick="closeMobileMenu()">সেবা সমূহ</a>
+        <a href="#hospitals-section" class="nav-link" data-i18n="navHospitals" onclick="closeMobileMenu()">হাসপাতাল হাব</a>
+        <a href="#journey-section" class="nav-link" data-i18n="navJourney" onclick="closeMobileMenu()">পেশেন্ট জার্নি</a>
+        <a href="#packages-section" class="nav-link" data-i18n="navPackages" onclick="closeMobileMenu()">হেলথ প্যাকেজ</a>
+        <a href="#stories-section" class="nav-link" data-i18n="navStories" onclick="closeMobileMenu()">পেশেন্ট স্টোরিজ</a>
+        <a href="#contact-footer" class="nav-link" data-i18n="navContact" onclick="closeMobileMenu()">যোগাযোগ</a>
+      </nav>
     </div>
   </header>
 
@@ -1315,17 +1760,17 @@
           <div>
             <span class="chip" data-status="alert">
               <i data-lucide="plane-takeoff" aria-hidden="true"></i>
-              <span data-i18n="heroBadge">জরুরি আইসিইউ ও স্ট্র্যাচার এয়ার অ্যাম্বুলেন্স সার্ভিস</span>
+              <span data-i18n="heroBadge">মেডিকেল ট্যুরিজম, এয়ার অ্যাম্বুলেন্স ও বিশ্বমানের ভ্রমণ সহায়তা</span>
             </span>
 
-            <h1 id="hero-title" class="hero-en-title">Your Health, Our Sacred Priority</h1>
-            <p class="hero-bn-subtitle" data-i18n="heroSubBn">জরুরি আইসিইউ ও স্ট্র্যাচার সুবিধা সমৃদ্ধ এয়ার অ্যাম্বুলেন্স এবং বিশ্বমানের মেডিকেল ট্যুরিজম সেবা</p>
-            <p class="hero-lede" data-i18n="heroLede">সংকটাপন্ন রোগীদের জন্য ২৪/৭ আইসিইউ এয়ার অ্যাম্বুলেন্স ও মেডিকেল স্ট্র্যাচার ট্রান্সফার থেকে শুরু করে থাইল্যান্ড ও চায়নার ১৫টি শীর্ষস্থানীয় হাসপাতালে বিশেষজ্ঞ ডাক্তার অ্যাপয়েন্টমেন্ট, ইমার্জেন্সি মেডিকেল ভিসা, দোভাষী ও পোস্ট-ট্রিটমেন্ট সহায়তা—সবই এক ছাতার নিচে।</p>
+            <h1 id="hero-title" class="hero-en-title" data-i18n="heroTitle">চিকিৎসা ও হলিডে যাত্রায় বিশ্বস্ত সহায়তা</h1>
+            <p class="hero-bn-subtitle" data-i18n="heroSubBn">মেডিকেল ট্যুরিজম, এয়ার অ্যাম্বুলেন্স ও বিশ্বমানের ভ্রমণ সহায়তা</p>
+            <p class="hero-lede" data-i18n="heroLede">চিকিৎসার জন্য বিদেশযাত্রা হোক বা আন্তর্জাতিক হলিডে ট্রিপ, ভিসা, এয়ার টিকিট, হোটেল, এয়ারপোর্ট ট্রানজিট এবং ভ্রমণ পরিকল্পনায় সহায়তা নিন। পাশাপাশি থাইল্যান্ড ও চায়নার ১৫টি পার্টনার হাসপাতালে চিকিৎসা সমন্বয়, আর জরুরি প্রয়োজনে ২৪/৭ এয়ার অ্যাম্বুলেন্স ও স্ট্রেচার সাপোর্ট।</p>
 
             <div class="hero-actions">
-              <a href="#booking-section" class="btn btn-primary" onclick="selectServiceAndScroll('ইমার্জেন্সি এয়ার অ্যাম্বুলেন্স')">
-                <i data-lucide="ambulance" aria-hidden="true"></i>
-                <span data-i18n="heroPrimaryCta">জরুরি এয়ার অ্যাম্বুলেন্স বুক করুন</span>
+              <a href="#booking-section" class="btn btn-primary" onclick="selectServiceAndScroll('holiday-tourism')">
+                <i data-lucide="plane" aria-hidden="true"></i>
+                <span data-i18n="heroPrimaryCta">মেডিকেল বা হলিডে যাত্রার পরিকল্পনা করুন</span>
               </a>
               <a href="#hospitals-section" class="btn btn-secondary">
                 <i data-lucide="building-2" aria-hidden="true"></i>
@@ -1350,6 +1795,70 @@
 
           <!-- Right Column: Air Ambulance Corridor Schematic -->
           <div class="hero-visual-stack">
+            <section id="booking-section" class="hero-booking-panel" aria-labelledby="booking-heading">
+              <div class="section-header">
+                <h2 id="booking-heading" class="section-title" data-i18n="bookingHeading">একটি ছোট অনুরোধ পাঠান</h2>
+                <p class="section-lede" data-i18n="bookingLede">কয়েকটি তথ্য দিন, তারপর আপনার পছন্দের মাধ্যমে AirX Aviation-এর সাথে যোগাযোগ করুন।</p>
+              </div>
+
+              <form id="booking-form" class="form-card" onsubmit="return false" novalidate>
+                <div class="form-grid">
+                  <div class="field-group">
+                    <label for="patient-phone" class="field-label" data-i18n="lblPhone">আপনার ফোন নম্বর *</label>
+                    <input type="tel" id="patient-phone" class="input-control" required autocomplete="tel" inputmode="tel" oninput="validateContactPhone()" aria-describedby="phone-hint phone-error" placeholder="+880 1XXX XXXXXX">
+                    <span id="phone-hint" class="field-error" data-i18n="phoneHint">বাংলাদেশি মোবাইল নম্বর দিন।</span>
+                    <span id="phone-error" class="field-error" aria-live="polite"></span>
+                  </div>
+
+                  <div class="field-group">
+                    <label for="preferred-hub" class="field-label" data-i18n="lblHub">পছন্দের গন্তব্য</label>
+                    <select id="preferred-hub" class="input-control">
+                      <option value="undecided" data-i18n="hubUndecided">এখনও ঠিক করিনি</option>
+                      <option value="thailand" data-i18n="hubThailand">থাইল্যান্ড</option>
+                      <option value="china" data-i18n="hubChina">চীন</option>
+                    </select>
+                  </div>
+
+                  <div class="field-group field-full">
+                    <label for="service-type" class="field-label" data-i18n="lblService">আপনার কী ধরনের সহায়তা দরকার?</label>
+                    <select id="service-type" class="input-control">
+                      <option value="air-ambulance" data-i18n="bookingServiceAir">এয়ার অ্যাম্বুলেন্স ও ফ্লাইট সহায়তা</option>
+                      <option value="consultancy" data-i18n="bookingServiceMedical">হাসপাতাল ও ডাক্তার অ্যাপয়েন্টমেন্ট</option>
+                      <option value="visa" data-i18n="bookingServiceVisa">ভিসা ও ভ্রমণ সমন্বয়</option>
+                      <option value="holiday-tourism" data-i18n="bookingServiceTourism">হলিডে ট্যুরিজম ও এয়ার টিকিটিং</option>
+                      <option value="other" data-i18n="bookingServiceOther">অন্যান্য সেবা</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="privacy-note">
+                  <i data-lucide="shield-check" aria-hidden="true"></i>
+                  <span data-i18n="privacyNote">এই ফর্মে মেডিকেল রিপোর্ট বা সংবেদনশীল তথ্য দেবেন না। যোগাযোগ শুরু হলে নিরাপদভাবে রিপোর্ট শেয়ার করুন।</span>
+                </div>
+
+                <div class="form-actions">
+                  <button type="button" class="btn btn-primary" onclick="submitBooking('whatsapp', '8801711980949')">
+                    <i data-lucide="send" aria-hidden="true"></i>
+                    <span data-i18n="bookingSendWa">WhatsApp-এ পাঠান</span>
+                  </button>
+                  <button type="button" class="btn btn-secondary" onclick="submitBooking('whatsapp', '8801922330088')">
+                    <i data-lucide="message-circle" aria-hidden="true"></i>
+                    <span data-i18n="bookingAlternateWa">বিকল্প WhatsApp নম্বরে পাঠান</span>
+                  </button>
+                  <button type="button" class="btn btn-subtle" onclick="submitBooking('email')">
+                    <i data-lucide="mail" aria-hidden="true"></i>
+                    <span data-i18n="bookingEmail">ইমেইলে পাঠান</span>
+                  </button>
+                  <button type="button" class="btn btn-subtle" onclick="downloadBookingBrief()">
+                    <i data-lucide="download" aria-hidden="true"></i>
+                    <span data-i18n="downloadBrief">মেডিকেল ব্রিফ ডাউনলোড</span>
+                  </button>
+                </div>
+
+                <div id="form-status-banner" class="form-status-banner" role="status" aria-live="polite"></div>
+              </form>
+            </section>
+
             <div class="dispatch-panel">
               <div class="dispatch-header">
                 <h2 class="dispatch-title" data-i18n="dispatchTitle">দ্রুত এয়ার মেডিকেল ইভাকুয়েশন করিডোর</h2>
@@ -1357,7 +1866,7 @@
               </div>
 
               <div class="corridor-svg-wrap">
-                <svg viewBox="0 0 460 190" width="100%" height="auto" role="img" aria-label="Dhaka to Bangkok, Guangzhou and Kunming Air Ambulance flight corridor diagram">
+                <svg viewBox="0 0 460 190" width="100%" height="auto" role="img" aria-label="Dhaka to Bangkok, Guangzhou and Kunming Air Ambulance flight corridor diagram" data-i18n-aria-label="routeGraphicLabel">
                   <!-- Grid lines -->
                   <line x1="20" y1="45" x2="440" y2="45" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="4 4"/>
                   <line x1="20" y1="95" x2="440" y2="95" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="4 4"/>
@@ -1378,23 +1887,23 @@
                   <!-- Origin Node: Dhaka -->
                   <circle cx="72" cy="125" r="9" fill="var(--error)"/>
                   <circle cx="72" cy="125" r="15" fill="var(--error)" fill-opacity="0.16"/>
-                  <text x="72" y="156" text-anchor="middle" font-family="Figtree, sans-serif" font-size="12" font-weight="700" fill="var(--on-surface)">ঢাকা (DAC)</text>
-                  <text x="72" y="172" text-anchor="middle" font-family="Figtree, sans-serif" font-size="10" fill="var(--on-surface-variant)">হেড অফিস ও ডিসপ্যাচ</text>
+                  <text x="72" y="156" text-anchor="middle" font-family="Figtree, sans-serif" font-size="12" font-weight="700" fill="var(--on-surface)" data-i18n="routeDhaka">ঢাকা (DAC)</text>
+                  <text x="72" y="172" text-anchor="middle" font-family="Figtree, sans-serif" font-size="10" fill="var(--on-surface-variant)" data-i18n="routeOffice">হেড অফিস ও ডিসপ্যাচ</text>
 
                   <!-- Destination 1: Bangkok -->
                   <circle cx="375" cy="50" r="7" fill="var(--primary)"/>
-                  <text x="360" y="34" text-anchor="end" font-family="Figtree, sans-serif" font-size="12" font-weight="700" fill="var(--on-surface)">ব্যাংকক (BKK)</text>
-                  <text x="388" y="54" text-anchor="start" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="var(--on-primary-container)">~২.৫ ঘণ্টা</text>
+                  <text x="360" y="34" text-anchor="end" font-family="Figtree, sans-serif" font-size="12" font-weight="700" fill="var(--on-surface)" data-i18n="routeBangkok">ব্যাংকক (BKK)</text>
+                  <text x="388" y="54" text-anchor="start" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="var(--on-primary-container)" data-i18n="routeBkkTime">~২.৫ ঘণ্টা</text>
 
                   <!-- Destination 2: Kunming -->
                   <circle cx="375" cy="100" r="7" fill="var(--tertiary)"/>
-                  <text x="360" y="88" text-anchor="end" font-family="Figtree, sans-serif" font-size="12" font-weight="700" fill="var(--on-surface)">কুংমিং (KMG)</text>
-                  <text x="388" y="104" text-anchor="start" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="var(--secondary)">~২.৩ ঘণ্টা</text>
+                  <text x="360" y="88" text-anchor="end" font-family="Figtree, sans-serif" font-size="12" font-weight="700" fill="var(--on-surface)" data-i18n="routeKunming">কুংমিং (KMG)</text>
+                  <text x="388" y="104" text-anchor="start" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="var(--secondary)" data-i18n="routeKmgTime">~২.৩ ঘণ্টা</text>
 
                   <!-- Destination 3: Guangzhou -->
                   <circle cx="375" cy="148" r="7" fill="var(--primary)"/>
-                  <text x="360" y="138" text-anchor="end" font-family="Figtree, sans-serif" font-size="12" font-weight="700" fill="var(--on-surface)">গুয়াংজু (CAN)</text>
-                  <text x="388" y="152" text-anchor="start" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="var(--on-primary-container)">~৩.৫ ঘণ্টা</text>
+                  <text x="360" y="138" text-anchor="end" font-family="Figtree, sans-serif" font-size="12" font-weight="700" fill="var(--on-surface)" data-i18n="routeGuangzhou">গুয়াংজু (CAN)</text>
+                  <text x="388" y="152" text-anchor="start" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="var(--on-primary-container)" data-i18n="routeCanTime">~৩.৫ ঘণ্টা</text>
                 </svg>
               </div>
 
@@ -1446,20 +1955,20 @@
       </div>
     </section>
 
-    <!-- Full Services Gallery (9 Services) -->
+    <!-- Full Services Gallery (10 Services) -->
     <section id="services-section" class="band" aria-labelledby="services-heading">
       <div class="container">
-        <div class="section-header">
-          <h2 id="services-heading" class="section-title" data-i18n="servicesHeading">রোগীর প্রয়োজনে পূর্ণাঙ্গ ৯টি মেডিকেল ও এভিয়েশন সেবা</h2>
-          <p class="section-lede" data-i18n="servicesLede">ইমার্জেন্সি এয়ার অ্যাম্বুলেন্স থেকে শুরু করে চিকিৎসা শেষে নিরাপদ প্রত্যাবর্তন—প্রতিটি ধাপে পেশাদার মেডিকেল লজিস্টিকস সহায়তা।</p>
+        <div class="section-header reveal">
+          <h2 id="services-heading" class="section-title" data-i18n="servicesHeading">চিকিৎসা ও আন্তর্জাতিক ভ্রমণের জন্য ১০টি সমন্বিত সেবা</h2>
+            <p class="section-lede" data-i18n="servicesLede">মেডিকেল ট্যুরিজম ও হলিডে ভ্রমণের জন্য ভিসা, এয়ার টিকিট, হোটেল ও এয়ারপোর্ট ট্রানজিট থেকে চিকিৎসা ও এভিয়েশন সহায়তা পর্যন্ত।</p>
         </div>
 
         <div class="filter-row">
-          <div class="filter-pills" role="group" aria-label="Filter services by category">
-            <button type="button" class="filter-pill" aria-pressed="true" onclick="filterServices('all', this)" data-i18n="srvFilterAll">সকল সেবা (৯)</button>
+          <div class="filter-pills" role="group" aria-label="Filter services by category" data-i18n-aria-label="servicesFilterLabel">
+            <button type="button" class="filter-pill" aria-pressed="true" onclick="filterServices('all', this)" data-i18n="srvFilterAll">সকল সেবা (১০)</button>
             <button type="button" class="filter-pill" aria-pressed="false" onclick="filterServices('aviation', this)" data-i18n="srvFilterAviation">এয়ার অ্যাম্বুলেন্স ও এভিয়েশন</button>
             <button type="button" class="filter-pill" aria-pressed="false" onclick="filterServices('medical', this)" data-i18n="srvFilterMedical">চিকিৎসা ও ভিসা সহায়তা</button>
-            <button type="button" class="filter-pill" aria-pressed="false" onclick="filterServices('care', this)" data-i18n="srvFilterCare">থাকা, দোভাষী ও ফলো-আপ</button>
+            <button type="button" class="filter-pill" aria-pressed="false" onclick="filterServices('care', this)" data-i18n="srvFilterCare">থাকা, ভ্রমণ ও ফলো-আপ</button>
           </div>
         </div>
 
@@ -1470,25 +1979,20 @@
     <!-- Partner Hospitals & Logos Grid (15 International Hubs) -->
     <section id="hospitals-section" class="band band-wash" aria-labelledby="hospitals-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
           <h2 id="hospitals-heading" class="section-title" data-i18n="hospitalsHeading">থাইল্যান্ড ও চায়নার ১৫টি আন্তর্জাতিক পার্টনার হাসপাতাল</h2>
           <p class="section-lede" data-i18n="hospitalsLede">ব্যাংকক, গুয়াংজু ও কুংমিং-এর শীর্ষস্থানীয় সরকারি ও আন্তর্জাতিক অ্যাক্রেডিটেড হাসপাতালে সরাসরি অ্যাপয়েন্টমেন্ট ও রেফারেল সুবিধা।</p>
         </div>
 
-        <div class="partner-visual-strip" aria-label="Medical care and aviation travel imagery">
-          <figure><img src="assets/medical-care.jpg" alt="Medical specialist providing patient care" loading="lazy"></figure>
-          <figure><img src="assets/aviation-care.jpg" alt="Air travel route for medical tourism" loading="lazy"></figure>
-        </div>
-
         <div class="filter-row">
-          <div class="filter-pills" role="group" aria-label="Filter hospitals by country">
+          <div class="filter-pills" role="group" aria-label="Filter hospitals by country" data-i18n-aria-label="hospitalFilterLabel">
             <button type="button" class="filter-pill" aria-pressed="true" onclick="filterHospitals('all', this)" data-i18n="hospFilterAll">সকল হাব (১৫)</button>
             <button type="button" class="filter-pill" aria-pressed="false" onclick="filterHospitals('thailand', this)" data-i18n="hospFilterThai">থাইল্যান্ড — ব্যাংকক (৬)</button>
             <button type="button" class="filter-pill" aria-pressed="false" onclick="filterHospitals('china', this)" data-i18n="hospFilterChina">চায়না — গুয়াংজু ও কুংমিং (৯)</button>
           </div>
           <div class="search-box-wrap">
             <label for="hospital-search" class="field-label" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);" data-i18n="hospSearchLabel">হাসপাতাল বা রোগের বিভাগ খুঁজুন</label>
-            <input type="search" id="hospital-search" class="input-control" oninput="searchHospitals(this.value)" placeholder="হাসপাতাল বা স্পেশালিটি লিখুন (যেমন: Cancer, Heart, Bangkok)">
+            <input type="search" id="hospital-search" class="input-control" oninput="searchHospitals(this.value)" data-i18n-placeholder="hospSearchPlaceholder" placeholder="হাসপাতাল বা স্পেশালিটি লিখুন">
           </div>
         </div>
 
@@ -1507,50 +2011,38 @@
 
           <div class="hospitals-grid" id="hospitals-grid"></div>
         </div>
+
+        <div class="partner-visual-strip" aria-label="Medical care and aviation travel imagery" data-i18n-aria-label="partnerImageryLabel">
+          <figure><img src="assets/medical-care.jpg" alt="Medical specialist providing patient care" loading="lazy"></figure>
+          <figure><img src="assets/aviation-care.jpg" alt="Air travel route for medical tourism" loading="lazy"></figure>
+        </div>
       </div>
     </section>
 
-    <!-- 4-Step Patient Journey & Health Packages -->
+    <!-- Three-Step Patient Journey -->
     <section id="journey-section" class="band" aria-labelledby="journey-heading">
       <div class="container">
-        <div class="section-header">
-          <h2 id="journey-heading" class="section-title" data-i18n="journeyHeading">৪-ধাপের সহজ ও নিরাপদ পেশেন্ট জার্নি</h2>
-          <p class="section-lede" data-i18n="journeyLede">মেডিকেল রিপোর্ট জমা দেওয়া থেকে শুরু করে চিকিৎসা শেষে নিরাপদে দেশে ফেরা—প্রতিটি ধাপ দেখুন।</p>
+        <div class="section-header reveal">
+          <h2 id="journey-heading" class="section-title" data-i18n="journeyHeading">আপনার চিকিৎসা যাত্রা, তিনটি সহজ ধাপে</h2>
+          <p class="section-lede" data-i18n="journeyLede">রিপোর্ট শেয়ার থেকে চিকিৎসা পর্যন্ত—প্রতিটি পরবর্তী পদক্ষেপ পরিষ্কার।</p>
         </div>
 
-        <div class="journey-grid">
-          <div class="journey-steps-list" role="tablist" aria-label="4-step patient journey">
-            <button type="button" class="journey-step-btn" role="tab" aria-selected="true" onclick="selectJourneyStep(0, this)">
-              <span class="step-num-badge">১</span>
-              <span>
-                <strong style="display:block; font-family:var(--font-headline);" data-i18n="step1Title">ধাপ ১: মেডিকেল ফাইল সাবমিশন</strong>
-                <span style="font-size:var(--label-size); color:var(--on-surface-variant);" data-i18n="step1Sub">রিপোর্ট পর্যালোচনা ও জরুরি অবস্থা মূল্যায়ন</span>
-              </span>
-            </button>
-            <button type="button" class="journey-step-btn" role="tab" aria-selected="false" onclick="selectJourneyStep(1, this)">
-              <span class="step-num-badge">২</span>
-              <span>
-                <strong style="display:block; font-family:var(--font-headline);" data-i18n="step2Title">ধাপ ২: ডাক্তার নির্বাচন ও ব্যয় পরিকল্পনা</strong>
-                <span style="font-size:var(--label-size); color:var(--on-surface-variant);" data-i18n="step2Sub">বিশেষজ্ঞ মতামত, টেলিমেডিসিন ও স্বচ্ছ কোটেশন</span>
-              </span>
-            </button>
-            <button type="button" class="journey-step-btn" role="tab" aria-selected="false" onclick="selectJourneyStep(2, this)">
-              <span class="step-num-badge">৩</span>
-              <span>
-                <strong style="display:block; font-family:var(--font-headline);" data-i18n="step3Title">ধাপ ৩: ভিসা ও ফ্লাইট লজিস্টিকস</strong>
-                <span style="font-size:var(--label-size); color:var(--on-surface-variant);" data-i18n="step3Sub">ভিসা, এয়ার অ্যাম্বুলেন্স/স্ট্র্যাচার ও হোটেল বুকিং</span>
-              </span>
-            </button>
-            <button type="button" class="journey-step-btn" role="tab" aria-selected="false" onclick="selectJourneyStep(3, this)">
-              <span class="step-num-badge">৪</span>
-              <span>
-                <strong style="display:block; font-family:var(--font-headline);" data-i18n="step4Title">ধাপ ৪: চিকিৎসা ও নিরাপদ প্রত্যাবর্তন</strong>
-                <span style="font-size:var(--label-size); color:var(--on-surface-variant);" data-i18n="step4Sub">দোভাষীসহ চিকিৎসা, ডিসচার্জ ও ফলো-আপ কেয়ার</span>
-              </span>
-            </button>
-          </div>
-
-          <div class="journey-detail-panel" id="journey-detail-panel" aria-live="polite"></div>
+        <div class="three-step-journey" role="list" aria-label="Three steps in the medical travel journey" data-i18n-aria-label="journeyAria">
+          <article class="journey-card" role="listitem">
+            <span class="journey-card-number" aria-hidden="true">01</span>
+            <h3 data-i18n="step1Title">মেডিকেল রিপোর্ট শেয়ার করুন</h3>
+            <p data-i18n="step1Sub">আপনার প্রয়োজন জানাতে আমাদের সাথে যোগাযোগ করুন।</p>
+          </article>
+          <article class="journey-card" role="listitem">
+            <span class="journey-card-number" aria-hidden="true">02</span>
+            <h3 data-i18n="step2Title">ভিসা ও অ্যাপয়েন্টমেন্ট</h3>
+            <p data-i18n="step2Sub">পছন্দের হাসপাতাল, চিকিৎসক ও ভ্রমণ-পরিকল্পনা সমন্বয় করুন।</p>
+          </article>
+          <article class="journey-card" role="listitem">
+            <span class="journey-card-number" aria-hidden="true">03</span>
+            <h3 data-i18n="step3Title">যাত্রা ও চিকিৎসা সহায়তা</h3>
+            <p data-i18n="step3Sub">যাত্রার আগে থেকে চিকিৎসা ও পরবর্তী সহায়তা পান।</p>
+          </article>
         </div>
       </div>
     </section>
@@ -1567,16 +2059,16 @@
       </div>
     </section>
 
-    <!-- Patient Stories & Success Testimonials -->
+    <!-- Patient support examples -->
     <section id="stories-section" class="band" aria-labelledby="stories-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="stories-heading" class="section-title" data-i18n="storiesHeading">পেশেন্ট স্টোরিজ ও সাকসেস টেস্টিমোনিয়ালস</h2>
-          <p class="section-lede" data-i18n="storiesLede">হৃদরোগ, ক্যানসার এবং জরুরি এয়ার অ্যাম্বুলেন্স স্থানান্তরের মাধ্যমে সুস্থ হয়ে ওঠা রোগী ও পরিবারের বাস্তব অভিজ্ঞতা।</p>
+          <h2 id="stories-heading" class="section-title" data-i18n="storiesHeading">রোগী সহায়তার উদাহরণ</h2>
+          <p class="section-lede" data-i18n="storiesLede">এয়ার অ্যাম্বুলেন্স, হৃদরোগ ও ক্যানসার-সেবার বিভিন্ন সমন্বয় পরিস্থিতি।</p>
         </div>
 
         <div class="filter-row">
-          <div class="filter-pills" role="group" aria-label="Filter patient stories">
+          <div class="filter-pills" role="group" aria-label="Filter patient stories" data-i18n-aria-label="storyFilterLabel">
             <button type="button" class="filter-pill" aria-pressed="true" onclick="filterStories('all', this)" data-i18n="storyFilterAll">সব অভিজ্ঞতা</button>
             <button type="button" class="filter-pill" aria-pressed="false" onclick="filterStories('air', this)" data-i18n="storyFilterAir">এয়ার অ্যাম্বুলেন্স</button>
             <button type="button" class="filter-pill" aria-pressed="false" onclick="filterStories('cancer', this)" data-i18n="storyFilterCancer">ক্যানসার চিকিৎসা</button>
@@ -1588,131 +2080,21 @@
       </div>
     </section>
 
-    <!-- Quick Booking & Medical Document Upload Form -->
-    <section id="booking-section" class="band band-wash" aria-labelledby="booking-heading">
+    <section id="booking-contact-cta" class="band band-wash" aria-labelledby="contact-cta-heading">
       <div class="container">
-        <div class="section-header">
-          <h2 id="booking-heading" class="section-title" data-i18n="bookingHeading">কুইক বুকিং ও মেডিকেল ডকুমেন্ট আপলোড</h2>
-          <p class="section-lede" data-i18n="bookingLede">রোগীর তথ্য ও মেডিকেল রিপোর্ট যুক্ত করুন; আমাদের মেডিকেল কনসালটেন্সি ও এয়ার অ্যাম্বুলেন্স ডিসপ্যাচ টিম দ্রুত যোগাযোগ করবে।</p>
-        </div>
-
-        <div class="booking-grid">
-          <form id="booking-form" class="form-card" onsubmit="handleBookingSubmit(event)" novalidate>
-            <div class="form-grid">
-              <div class="field-group">
-                <label for="patient-name" class="field-label" data-i18n="lblName">রোগীর পূর্ণ নাম *</label>
-                <input type="text" id="patient-name" class="input-control" required oninput="updateLiveDraft()" placeholder="যেমন: মো. সাইফুল ইসলাম">
-              </div>
-
-              <div class="field-group">
-                <label for="patient-phone" class="field-label" data-i18n="lblPhone">ফোন নম্বর *</label>
-                <input type="tel" id="patient-phone" class="input-control" required oninput="updateLiveDraft()" placeholder="+88 01XXX XXXXXX">
-              </div>
-
-              <div class="field-group">
-                <label for="patient-whatsapp" class="field-label" data-i18n="lblWhatsapp">হোয়াটসঅ্যাপ নম্বর</label>
-                <input type="tel" id="patient-whatsapp" class="input-control" oninput="updateLiveDraft()" placeholder="+88 01XXX XXXXXX">
-              </div>
-
-              <div class="field-group">
-                <label for="preferred-hub" class="field-label" data-i18n="lblHub">পছন্দের গন্তব্য / হাসপাতাল</label>
-                <select id="preferred-hub" class="input-control" onchange="updateLiveDraft()">
-                  <option value="থাইল্যান্ড — ব্যাংকক হাব">থাইল্যান্ড — ব্যাংকক হাব (৬টি হাসপাতাল)</option>
-                  <option value="চায়না — গুয়াংজু ও কুংমিং হাব">চায়না — গুয়াংজু ও কুংমিং হাব (৯টি হাসপাতাল)</option>
-                  <option value="Bumrungrad International Hospital">Bumrungrad International Hospital</option>
-                  <option value="Bangkok Hospital">Bangkok Hospital</option>
-                  <option value="Samitivej Hospital">Samitivej Hospital</option>
-                  <option value="MedPark Hospital">MedPark Hospital</option>
-                  <option value="Phyathai 1 Hospital">Phyathai 1 Hospital</option>
-                  <option value="Nanfang Hospital (Guangzhou)">Nanfang Hospital (Guangzhou)</option>
-                  <option value="Sun Yat-sen Cancer Center (Guangzhou)">Sun Yat-sen Cancer Center (Guangzhou)</option>
-                  <option value="বিশেষজ্ঞ পরামর্শ অনুযায়ী">বিশেষজ্ঞ পরামর্শ অনুযায়ী</option>
-                </select>
-              </div>
-
-              <div class="field-group field-full">
-                <label for="service-type" class="field-label" data-i18n="lblService">প্রয়োজনীয় সেবার ধরন *</label>
-                <select id="service-type" class="input-control" onchange="updateLiveDraft()">
-                  <option value="ইমার্জেন্সি এয়ার অ্যাম্বুলেন্স">ইমার্জেন্সি এয়ার অ্যাম্বুলেন্স (ICU / স্ট্র্যাচার ট্রান্সফার)</option>
-                  <option value="ফ্রি মেডিকেল কনসালটেন্সি ও ডক্টর অ্যাপয়েন্টমেন্ট">ফ্রি মেডিকেল কনসালটেন্সি ও ডক্টর অ্যাপয়েন্টমেন্ট</option>
-                  <option value="ইমার্জেন্সি মেডিকেল ভিসা প্রসেসিং">ইমার্জেন্সি মেডিকেল ভিসা প্রসেসিং</option>
-                  <option value="টেলিমেডিসিন">টেলিমেডিসিন (অনলাইন বিশেষজ্ঞ পরামর্শ)</option>
-                  <option value="স্পেশাল মেডিকেল ইকুইপমেন্ট ব্যাগেজ পারমিশন">স্পেশাল মেডিকেল ইকুইপমেন্ট ব্যাগেজ পারমিশন</option>
-                  <option value="এয়ারপোর্ট পিকআপ ও অ্যাম্বুলেন্স/ক্যাব ট্রানজিট">এয়ারপোর্ট পিকআপ ও অ্যাম্বুলেন্স/ক্যাব ট্রানজিট</option>
-                  <option value="হোটেল ও অ্যাপার্টমেন্ট বুকিং">হাসপাতাল সংলগ্ন হোটেল ও অ্যাপার্টমেন্ট বুকিং</option>
-                  <option value="হেলথ প্যাকেজ ও ডায়াগনস্টিক প্রমোশন">হেলথ প্যাকেজ ও ডায়াগনস্টিক প্রমোশন</option>
-                </select>
-              </div>
-
-              <div class="field-group field-full">
-                <label for="medical-notes" class="field-label" data-i18n="lblNotes">রোগের সংক্ষিপ্ত বিবরণ ও জরুরি নোট</label>
-                <textarea id="medical-notes" class="input-control" oninput="updateLiveDraft()" placeholder="বর্তমান শারীরিক অবস্থা, অক্সিজেন/আইসিইউ প্রয়োজন কিনা বা সম্ভাব্য ভ্রমণের তারিখ লিখুন..."></textarea>
-              </div>
-
-              <div class="field-group field-full">
-                <label for="medical-files" class="field-label" data-i18n="lblFiles">মেডিকেল ডকুমেন্ট আপলোড (প্রেসক্রিপশন / রিপোর্ট / পাসপোর্ট কপি)</label>
-                <div class="file-drop-zone" id="file-drop-zone" onclick="triggerFilePicker()" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleFileDrop(event)">
-                  <i data-lucide="file-up" aria-hidden="true"></i>
-                  <p style="margin:var(--space-xs) 0 0 0; font-weight:600;" data-i18n="dropText">ফাইল নির্বাচন করতে ক্লিক করুন অথবা এখানে ড্র্যাগ করে ছাড়ুন</p>
-                  <p style="margin:var(--space-xs) 0 0 0; font-size:var(--label-size); color:var(--on-surface-variant);" data-i18n="dropHint">সমর্থিত ফরম্যাট: PDF, JPG, PNG, DOC (শুধুমাত্র ফাইলের মেটাডাটা সংরক্ষিত হয়)</p>
-                </div>
-                <input type="file" id="medical-files" multiple accept=".pdf,.jpg,.jpeg,.png,.doc,.docx" style="display:none;" onchange="handleFileSelection(this.files)">
-                <div class="uploaded-files-list" id="uploaded-files-list" aria-live="polite"></div>
-              </div>
-            </div>
-
-            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--space-md); margin-top:var(--space-lg);">
-              <button type="submit" class="btn btn-primary">
-                <i data-lucide="send" aria-hidden="true"></i>
-                <span data-i18n="submitBtn">আবেদন ও রিপোর্ট জমা দিন</span>
-              </button>
-              <button type="button" class="btn btn-subtle" onclick="resetBookingForm(this)">
-                <i data-lucide="rotate-ccw" aria-hidden="true"></i>
-                <span data-i18n="resetBtn">ফর্ম রিসেট করুন</span>
-              </button>
-            </div>
-
-            <div id="form-status-banner" class="form-status-banner" role="status" aria-live="polite"></div>
-          </form>
-
-          <!-- Live Request Summary & Direct Emergency Desk -->
-          <aside class="desk-sidebar" aria-label="Booking summary and emergency contacts">
-            <div class="desk-card">
-              <div style="display:flex; align-items:center; justify-content:space-between; gap:var(--space-sm); margin-bottom:var(--space-sm);">
-                <h3 style="margin:0; font-family:var(--font-headline); font-weight:700; font-size:1.1rem;" data-i18n="summaryTitle">লাইভ বুকিং সারাংশ</h3>
-                <span class="saved-badge" id="draft-saved-badge">
-                  <i data-lucide="check-circle-2" aria-hidden="true"></i>
-                  <span data-i18n="draftSaved">অটো-সেভড</span>
-                </span>
-              </div>
-              <div id="live-summary-content" style="font-size:0.95rem; color:var(--on-surface-variant); display:grid; gap:var(--space-xs);"></div>
-              <div style="margin-top:var(--space-md); padding-top:var(--space-md); border-top:var(--card-border);">
-                <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" onclick="downloadBookingBrief()">
-                  <i data-lucide="download" aria-hidden="true"></i>
-                  <span data-i18n="downloadBrief">রিকোয়েস্ট সামারি ডাউনলোড (.txt)</span>
-                </button>
-              </div>
-            </div>
-
-            <div class="status-card" data-status="alert">
-              <h3 style="margin:0 0 var(--space-xs) 0; font-family:var(--font-headline); font-weight:700; font-size:1.05rem;" data-i18n="urgentDeskTitle">জরুরি এয়ার অ্যাম্বুলেন্স ডিসপ্যাচ ডেস্ক</h3>
-              <p style="margin:0 0 var(--space-md) 0; font-size:0.93rem; color:var(--on-surface-variant);" data-i18n="urgentDeskDesc">আইসিইউ রোগী স্থানান্তরের জন্য সরাসরি তেজগাঁও হেড অফিস হটলাইনে কল বা হোয়াটসঅ্যাপ করুন:</p>
-              <div style="display:grid; gap:var(--space-sm);">
-                <a class="btn btn-subtle btn-sm" style="justify-content:flex-start;" href="https://wa.me/8801711980949?text=Hello%20AirX%20Aviation%2C%20I%20need%20an%20appointment." target="_blank" rel="noopener">
-                  <i data-lucide="phone" aria-hidden="true"></i>
-                  <span>+88 01711 980949 (WhatsApp)</span>
-                </a>
-                <a class="btn btn-subtle btn-sm" style="justify-content:flex-start;" href="https://wa.me/8801922330088?text=Hello%20AirX%20Aviation%2C%20I%20need%20an%20appointment." target="_blank" rel="noopener">
-                  <i data-lucide="phone" aria-hidden="true"></i>
-                  <span>+88 01922 330088 (WhatsApp)</span>
-                </a>
-                <a class="btn btn-subtle btn-sm" style="justify-content:flex-start;" href="mailto:airxaviation1@gmail.com?subject=AirX%20Aviation%20Appointment%20Request">
-                  <i data-lucide="mail" aria-hidden="true"></i>
-                  <span>airxaviation1@gmail.com</span>
-                </a>
-              </div>
-            </div>
-          </aside>
+        <div class="contact-cta-card">
+          <div>
+            <h2 id="contact-cta-heading" class="section-title" data-i18n="contactCtaHeading">যাত্রার পরিকল্পনায় সহায়তা দরকার?</h2>
+            <p class="section-lede" data-i18n="contactCtaLede">ফোন বা WhatsApp-এ AirX Aviation-এর সাথে সরাসরি কথা বলুন।</p>
+          </div>
+          <div class="contact-cta-actions">
+            <a class="btn btn-primary" href="tel:+8801711980949">
+              <i data-lucide="phone" aria-hidden="true"></i><span data-i18n="dockCall">এখনই কল</span>
+            </a>
+            <a class="btn btn-secondary" href="https://wa.me/8801711980949" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="message-circle" aria-hidden="true"></i><span data-i18n="dockWhatsApp">WhatsApp</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -1723,13 +2105,8 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div style="display:flex; align-items:center; gap:var(--space-sm); margin-bottom:var(--space-sm);">
-            <svg width="38" height="38" viewBox="0 0 46 46" fill="none" aria-hidden="true">
-              <rect width="46" height="46" rx="10" fill="var(--primary)"/>
-              <path d="M12 29L23 11L34 29H28.5L23 19.8L17.5 29H12Z" fill="var(--on-primary)"/>
-              <path d="M20.5 26H25.5V31H20.5V26Z" fill="var(--surface-container)"/>
-              <path d="M18 28.5H28V31.5H18V28.5Z" fill="var(--surface-container)"/>
-            </svg>
+          <div class="footer-brand-lockup" style="display:flex; align-items:center; gap:var(--space-sm); margin-bottom:var(--space-sm);">
+            <img class="brand-logo" src="assets/airx-logo.jpg" alt="" loading="lazy">
             <div>
               <strong style="font-family:var(--font-headline); font-size:1.2rem; display:block;">AirX Aviation (এয়ার এক্স এভিয়েশন)</strong>
               <span style="font-size:var(--label-size); font-weight:700; color:var(--on-primary-container);">Fly Beyond Boundaries</span>
@@ -1742,7 +2119,7 @@
           <h3 class="footer-heading" data-i18n="footerOfficeTitle">হেড অফিস ও সরাসরি যোগাযোগ (ঢাকা)</h3>
           <ul class="footer-list">
             <li>
-              <strong data-i18n="addressLabel">ঠিকানা:</strong> Nahar Monjil, 5/3, East Tejturi Bazar, Tejgaon, Dhaka-1215
+              <strong data-i18n="addressLabel">ঠিকানা:</strong> Nahar Monjil, 5/3, East Tejturi Bazar, Tejgaon, Dhaka-1215, Bangladesh
             </li>
             <li>
               <strong data-i18n="phoneLabel">ফোন ও হোয়াটসঅ্যাপ:</strong> +88 01711 980949, +88 01922 330088
@@ -1760,7 +2137,9 @@
             <li><a href="#hospitals-section" data-i18n="navHospitals">পার্টনার হাসপাতাল (থাইল্যান্ড ও চায়না)</a></li>
             <li><a href="#journey-section" data-i18n="navJourney">৪-ধাপের পেশেন্ট জার্নি</a></li>
             <li><a href="#packages-section" data-i18n="navPackages">হেলথ প্যাকেজ ও চেকআপ</a></li>
-            <li><a href="#booking-section" data-i18n="bookBtn">অ্যাপয়েন্টমেন্ট ও মেডিকেল ডকুমেন্ট আপলোড</a></li>
+            <li><a href="#booking-section" data-i18n="bookBtn">অ্যাপয়েন্টমেন্ট বুক করুন</a></li>
+            <li><a href="https://www.facebook.com/share/1MEZXKKZt9/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://www.instagram.com/air_xaviation?dmpr=dGJuaTc1czlnMXJi" target="_blank" rel="noopener noreferrer">Instagram</a></li>
           </ul>
         </div>
       </div>
@@ -1772,9 +2151,6 @@
     </div>
   </footer>
 
-  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite"></div>
-
-  <api-shim></api-shim>
   <script>
     /* --- Core Data Models (Backtick strings for safe escaping) --- */
     const SERVICES = [
@@ -1912,6 +2288,21 @@
         descBn: `চিকিৎসা শেষে দেশে ফিরে আসার পরও ফলো-আপ রিপোর্ট পাঠানো, ওষুধের ডোজ সমন্বয় এবং পরবর্তী চেকআপ সিডিউল পরিচালনায় নিরবচ্ছিন্ন সহায়তা।`,
         descEn: `Ongoing post-discharge follow-ups, lab report coordination with overseas doctors, and medication guidance after returning home.`,
         descAr: `متابعة مستمرة بعد العودة إلى الوطن وتنسيق نتائج الفحوصات ومواعيد المراجعة مع الأطباء.`
+      },
+      {
+        id: `holiday-tourism`,
+        category: `care`,
+        urgent: false,
+        icon: `plane`,
+        badgeBn: `আন্তর্জাতিক ভ্রমণ`,
+        badgeEn: `Global Travel`,
+        badgeAr: `السفر الدولي`,
+        titleBn: `হলিডে ট্যুরিজম ও এয়ার টিকিটিং`,
+        titleEn: `Holiday Tourism & Air Ticketing`,
+        titleAr: `السياحة الترفيهية وتذاكر الطيران`,
+        descBn: `আন্তর্জাতিক অবকাশযাত্রার পরিকল্পনা, এয়ার টিকিট, হোটেল বুকিং, ভিসা-সংক্রান্ত দিকনির্দেশনা ও বিমানবন্দর ট্রানজিট সমন্বয়।`,
+        descEn: `Plan an international holiday with air-ticket coordination, hotel bookings, visa guidance, and airport transit support.`,
+        descAr: `تنسيق رحلات العطلات الدولية وتذاكر الطيران وحجوزات الفنادق والإرشاد بشأن التأشيرات والتنقل من المطار.`
       }
     ];
 
@@ -2072,96 +2463,99 @@
       }
     ];
 
-    const JOURNEY_STEPS = [
-      {
-        num: `১`,
-        badge: `ধাপ ১ — ফাইল সাবমিশন`,
-        title: `মেডিকেল ফাইল সাবমিশন ও প্রাথমিক মূল্যায়ন`,
-        desc: `রোগীর সর্বশেষ ডায়াগনস্টিক রিপোর্ট, ডিসচার্জ সামারি, প্রেসক্রিপশন ও পাসপোর্ট কপি আমাদের ফর্ম বা হোয়াটসঅ্যাপের মাধ্যমে পাঠান। জরুরি ক্ষেত্রে এয়ার অ্যাম্বুলেন্সের মেডিকেল ফিটনেস (Fit-to-Fly) যাচাই তাৎক্ষণিক শুরু হয়।`,
-        checklist: [
-          `সর্বশেষ ল্যাব রিপোর্ট, সিটি/এমআরআই স্ক্যান ও চিকিৎসকের নোট সংগ্রহ`,
-          `রোগীর অক্সিজেন, স্ট্র্যাচার বা ভেন্টিলেটর চাহিদা তাৎক্ষণিক যাচাই`,
-          `থাইল্যান্ড বা চায়নার উপযুক্ত হাসপাতাল বিভাগে সরাসরি ফাইল প্রেরণ`
-        ]
-      },
-      {
-        num: `২`,
-        badge: `ধাপ ২ — ডাক্তার ও পরিকল্পনা`,
-        title: `ডাক্তার নির্বাচন, টেলিমেডিসিন ও স্বচ্ছ ব্যয় নির্ধারণ`,
-        desc: `আমাদের ১৫টি পার্টনার হাসপাতালের সংশ্লিষ্ট বিশেষজ্ঞ প্যানেলের মতামতের ভিত্তিতে সেরা ডাক্তার ও হাসপাতাল নির্বাচন করা হয়। চাইলে যাত্রার আগেই টেলিমেডিসিন ভিডিও কলে ডাক্তারের সাথে কথা বলতে পারবেন।`,
-        checklist: [
-          `রোগ অনুযায়ী বিশেষজ্ঞ ডাক্তারের প্রোফাইল ও অ্যাপয়েন্টমেন্ট স্লট নিশ্চিত`,
-          `জিরো-হিডেন-চার্জ স্বচ্ছ সম্ভাব্য চিকিৎসা ব্যয় ও থাকার হিসাব প্রদান`,
-          `প্রয়োজনে অগ্রিম অনলাইন টেলিমেডিসিন কনসালটেশন আয়োজন`
-        ]
-      },
-      {
-        num: `৩`,
-        badge: `ধাপ ৩ — ভিসা ও এভিয়েশন`,
-        title: `ইমার্জেন্সি ভিসা, এয়ার অ্যাম্বুলেন্স ও আবাসন লজিস্টিকস`,
-        desc: `হাসপাতালের মেডিকেল ইনভাইটেশন লেটারসহ দ্রুত ভিসা প্রসেসিং সম্পন্ন হয়। AirX Aviation-এর নিজস্ব এভিয়েশন সমন্বয়ে এয়ার অ্যাম্বুলেন্স বা কমার্শিয়াল ফ্লাইটে স্ট্র্যাচার ও মেডিকেল ইকুইপমেন্ট পারমিশন নেওয়া হয়।`,
-        checklist: [
-          `ইমার্জেন্সি মেডিকেল ভিসা প্রসেসিং ও দূতাবাস নথিপত্র সমন্বয়`,
-          `ICU এয়ার অ্যাম্বুলেন্স অথবা ফ্লাইটে স্ট্র্যাচার ও অক্সিজেন ক্লিয়ারেন্স`,
-          `হাসপাতাল সংলগ্ন হোটেল বা সার্ভিস অ্যাপার্টমেন্ট অগ্রিম বুকিং`
-        ]
-      },
-      {
-        num: `৪`,
-        badge: `ধাপ ৪ — চিকিৎসা ও প্রত্যাবর্তন`,
-        title: `এয়ারপোর্ট পিকআপ, দোভাষীসহ চিকিৎসা ও নিরাপদ প্রত্যাবর্তন`,
-        desc: `ব্যাংকক, গুয়াংজু বা কুংমিং এয়ারপোর্টে পৌঁছেই অ্যাম্বুলেন্স/ক্যাব পিকআপ ও দক্ষ দোভাষী সহায়তা পাবেন। চিকিৎসা শেষে সুস্থ অবস্থায় দেশে ফেরার পরও নিয়মিত পোস্ট-ট্রিটমেন্ট ফলো-আপ চলতে থাকে।`,
-        checklist: [
-          `বিমানবন্দর থেকে সরাসরি হাসপাতালে অ্যাম্বুলেন্স বা প্রাইভেট ক্যাব ট্রানজিট`,
-          `হাসপাতালে বাংলা, ইংরেজি, থাই ও মান্দারিন মেডিকেল ইন্টারপ্রেটার`,
-          `দেশে ফেরার পর অনলাইন ফলো-আপ, রিপোর্ট ও ওষুধ সমন্বয়`
-        ]
-      }
-    ];
+    const HOSPITAL_EN = {
+      bumrungrad: { city: `Bangkok, Thailand`, specialty: `Cardiology, oncology, neurosurgery, organ transplantation, and multispecialty care` },
+      "bangkok-hospital": { city: `Bangkok, Thailand`, specialty: `Heart institute, cancer care, trauma, and emergency air-medical receiving` },
+      samitivej: { city: `Bangkok, Thailand`, specialty: `Pediatrics, bone marrow transplant, gastroenterology, and liver care` },
+      medpark: { city: `Bangkok, Thailand`, specialty: `Tertiary care, robotic surgery, cardiovascular care, and critical care` },
+      intrarat: { city: `Bangkok, Thailand`, specialty: `Orthopedics, general surgery, maternity, and inpatient care` },
+      "phyathai-1": { city: `Bangkok, Thailand`, specialty: `CT and MRI diagnostic imaging, stroke care, and spine surgery` },
+      nanfang: { city: `Guangzhou, China`, specialty: `Hepatology, nephrology, hematology, and complex transplant surgery` },
+      "sysu-cancer": { city: `Guangzhou, China`, specialty: `Precision oncology, immunotherapy, radiotherapy, and nasopharyngeal cancer care` },
+      "sysu-first": { city: `Guangzhou, China`, specialty: `Organ transplantation, cardiothoracic surgery, and tertiary referral care` },
+      "gz-respiratory": { city: `Guangzhou, China`, specialty: `Respiratory medicine, complex lung conditions, ICU, and thoracic care` },
+      "gd-provincial": { city: `Guangzhou, China`, specialty: `Cardiovascular institute, interventional cardiology, and oncology` },
+      zhujiang: { city: `Guangzhou, China`, specialty: `Neurosurgery, emergency trauma, orthopedics, and hepatobiliary surgery` },
+      jinan: { city: `Guangzhou, China`, specialty: `Minimally invasive surgery, rehabilitation, and international patient services` },
+      jinshazhou: { city: `Guangzhou, China`, specialty: `Integrated oncology, precision tumor care, and targeted therapy` },
+      "kunming-hub": { city: `Kunming, Yunnan, China`, specialty: `Oncology, cardiac care, and emergency-care referrals` }
+    };
 
     const PACKAGES = [
       {
         id: `pkg-ct-mri`,
         tag: `চলমান প্রমোশন`,
+        tagEn: `Current offer`,
         hospital: `Phyathai 1 Hospital — ব্যাংকক`,
+        hospitalEn: `Phyathai 1 Hospital — Bangkok`,
+        titleBn: `সিটি ও এমআরআই ডায়াগনস্টিক ইমেজিং`,
         title: `Special One Price CT & MRI Diagnostic Imaging`,
         points: [
           `উন্নত রেজুলেশনের CT ও MRI ডায়াগনস্টিক স্ক্যান নির্ধারিত এক মূল্যে`,
           `দ্রুত রিপোর্ট প্রদান ও বিশেষজ্ঞ চিকিৎসকের পর্যালোচনা সমন্বয়`,
           `এয়ারপোর্ট পিকআপ ও বাংলা দোভাষী সহায়তা অন্তর্ভুক্ত`
+        ],
+        pointsEn: [
+          `CT and MRI diagnostic imaging at a set price`,
+          `Coordination for report delivery and specialist review`,
+          `Airport pickup and Bengali interpreter coordination`
         ]
       },
       {
         id: `pkg-air-icu`,
         tag: `২৪/৭ ইমার্জেন্সি`,
+        tagEn: `24/7 emergency`,
         hospital: `AirX Aviation — ঢাকা থেকে ব্যাংকক / গুয়াংজু / কুংমিং`,
+        hospitalEn: `AirX Aviation — Dhaka to Bangkok / Guangzhou / Kunming`,
+        titleBn: `আইসিইউ এয়ার অ্যাম্বুলেন্স ও কমার্শিয়াল স্ট্র্যাচার`,
         title: `ICU Air Ambulance & Commercial Stretcher Evacuation`,
         points: [
           `ভেন্টিলেটর, কার্ডিয়াক মনিটর ও ফ্লাইট ডাক্তার/নার্স টিম`,
           `সিভিল এভিয়েশন ও মেডিকেল ইকুইপমেন্ট ব্যাগেজ পারমিশন`,
           `ঢাকা থেকে সরাসরি রিসিভিং হাসপাতালের ICU বেডে হস্তান্তর`
+        ],
+        pointsEn: [
+          `Ventilator, cardiac monitoring, and flight doctor/nurse coordination`,
+          `Aviation clearance for medical equipment baggage`,
+          `Coordination from Dhaka to the receiving hospital ICU`
         ]
       },
       {
         id: `pkg-oncology`,
         tag: `প্রিসিশন অনকোলজি`,
+        tagEn: `Precision oncology`,
         hospital: `Sun Yat-sen Cancer Center & Jinshazhou — গুয়াংজু`,
+        hospitalEn: `Sun Yat-sen Cancer Center & Jinshazhou — Guangzhou`,
+        titleBn: `ক্যানসার সেকেন্ড ওপিনিয়ন ও চিকিৎসা পরিকল্পনা`,
         title: `Comprehensive Cancer Second Opinion & Therapy Plan`,
         points: [
           `প্যাথলজি, PET-CT ও টার্গেটেড/ইমিউনোথেরাপি বোর্ড মূল্যায়ন`,
           `চাইনিজ মেডিকেল ভিসা ইনভাইটেশন ও মান্দারিন–বাংলা দোভাষী`,
           `হাসপাতাল সংলগ্ন ফ্যামিলি অ্যাপার্টমেন্ট ও পোস্ট-কেয়ার ফলো-আপ`
+        ],
+        pointsEn: [
+          `Coordination for pathology, PET-CT, and therapy-plan review`,
+          `Medical-visa invitation coordination and Mandarin–Bengali interpreting`,
+          `Nearby family accommodation and post-care follow-up coordination`
         ]
       },
       {
         id: `pkg-cardiac`,
         tag: `প্রিমিয়াম চেকআপ`,
+        tagEn: `Premium checkup`,
         hospital: `Bumrungrad / Bangkok / MedPark — ব্যাংকক`,
+        hospitalEn: `Bumrungrad / Bangkok Hospital / MedPark — Bangkok`,
+        titleBn: `কার্ডিয়াক ও পূর্ণাঙ্গ স্বাস্থ্য পরীক্ষা`,
         title: `Executive Cardiac & Full-Body Screening Package`,
         points: [
           `ইকো, ইটিটি, করোনারি রিস্ক প্রোফাইল ও সম্পূর্ণ ব্লাড প্যানেল`,
           `একই দিনে বিশেষজ্ঞ কার্ডিওলজিস্টের সাথে রিপোর্ট পর্যালোচনা`,
           `ভিসা সহায়তা, বিমানবন্দর ট্রানজিট ও হোটেল বুকিং সমন্বয়`
+        ],
+        pointsEn: [
+          `Echo, exercise stress test, coronary risk profile, and blood panel`,
+          `Coordination for same-day cardiologist report review`,
+          `Visa, airport transit, and hotel-booking coordination`
         ]
       }
     ];
@@ -2171,42 +2565,63 @@
         id: `story-1`,
         category: `air`,
         tag: `এয়ার অ্যাম্বুলেন্স ট্রান্সফার`,
-        patient: `মাহমুদুর রহমান`,
+        tagEn: `Air ambulance transfer`,
+        patient: `রোগী ও পরিবারের অভিজ্ঞতা`,
+        patientEn: `Patient and family perspective`,
         role: `জটিল কিডনি ও শ্বাসকষ্টজনিত জরুরি রোগী`,
+        roleEn: `Emergency transfer involving kidney and respiratory complications`,
         hospital: `ঢাকা -> ব্যাংকক হাসপাতাল`,
-        quote: `সংকটাপন্ন অবস্থায় বিদেশে নেওয়ার সময় আমরা ভীষণ দুশ্চিন্তায় ছিলাম। AirX Aviation দ্রুততম সময়ে মেডিকেল স্ট্র্যাচার, অক্সিজেন ও ফ্লাইট মেডিকেল টিমসহ এয়ার অ্যাম্বুলেন্সের ব্যবস্থা করে দেয়। ব্যাংকক এয়ারপোর্ট থেকে সরাসরি হাসপাতালের আইসিইউ পর্যন্ত পুরো সমন্বয় ছিল নিখুঁত।`
+        hospitalEn: `Dhaka to Bangkok hospital`,
+        quote: `সংকটাপন্ন অবস্থায় বিদেশে নেওয়ার সময় আমরা ভীষণ দুশ্চিন্তায় ছিলাম। AirX Aviation দ্রুততম সময়ে মেডিকেল স্ট্র্যাচার, অক্সিজেন ও ফ্লাইট মেডিকেল টিমসহ এয়ার অ্যাম্বুলেন্সের ব্যবস্থা করে দেয়। ব্যাংকক এয়ারপোর্ট থেকে সরাসরি হাসপাতালের আইসিইউ পর্যন্ত পুরো সমন্বয় ছিল নিখুঁত।`,
+        quoteEn: `We were anxious about arranging travel during a critical situation. AirX Aviation coordinated an air ambulance with a medical stretcher, oxygen, and a flight medical team. The coordination continued from Bangkok airport to the hospital ICU.`
       },
       {
         id: `story-2`,
         category: `cancer`,
         tag: `ক্যানসার কেয়ার ও ইন্টারপ্রেটার`,
-        patient: `রাজিয়া হক`,
+        tagEn: `Cancer care and interpreter support`,
+        patient: `রোগী ও পরিবারের অভিজ্ঞতা`,
+        patientEn: `Patient and family perspective`,
         role: `ব্রেস্ট ক্যানসার চিকিৎসা`,
+        roleEn: `Breast cancer care`,
         hospital: `সান ইয়াত-সেন ক্যান্সার সেন্টার, গুয়াংজু`,
-        quote: `রিপোর্ট জমা দেওয়ার ৪৮ ঘণ্টার মধ্যেই গুয়াংজুর শীর্ষ অনকোলজিস্টের মতামত ও খরচের পরিষ্কার ধারণা পাই। ইমার্জেন্সি মেডিকেল ভিসা, হাসপাতাল সংলগ্ন অ্যাপার্টমেন্ট এবং মান্দারিন–বাংলা দোভাষীর সহায়তায় পুরো চিকিৎসা নির্বিঘ্নে সম্পন্ন হয়েছে।`
+        hospitalEn: `Sun Yat-sen University Cancer Center, Guangzhou`,
+        quote: `রিপোর্ট জমা দেওয়ার ৪৮ ঘণ্টার মধ্যেই গুয়াংজুর শীর্ষ অনকোলজিস্টের মতামত ও খরচের পরিষ্কার ধারণা পাই। ইমার্জেন্সি মেডিকেল ভিসা, হাসপাতাল সংলগ্ন অ্যাপার্টমেন্ট এবং মান্দারিন–বাংলা দোভাষীর সহায়তায় পুরো চিকিৎসা নির্বিঘ্নে সম্পন্ন হয়েছে।`,
+        quoteEn: `Within 48 hours of sharing reports, we received an oncology opinion and a clear view of costs. Medical-visa coordination, nearby accommodation, and Mandarin–Bengali interpreter support helped us navigate the treatment journey.`
       },
       {
         id: `story-3`,
         category: `cardiac`,
         tag: `হৃদরোগ ও দ্রুত ভিসা`,
-        patient: `মো. মাজিদুল হক`,
+        tagEn: `Cardiac care and visa coordination`,
+        patient: `রোগী ও পরিবারের অভিজ্ঞতা`,
+        patientEn: `Patient and family perspective`,
         role: `হার্ট ব্লক ও করোনারি এনজিওগ্রাম`,
+        roleEn: `Heart block and coronary angiography`,
         hospital: `বামরুনগ্রাদ ইন্টারন্যাশনাল হাসপাতাল, ব্যাংকক`,
-        quote: `হঠাৎ বুকে ব্যথা ও হার্ট ব্লক ধরা পড়ার পর সময় নষ্ট করার সুযোগ ছিল না। AirX Aviation আমাদের মেডিকেল ভিসা, ডাক্তার অ্যাপয়েন্টমেন্ট ও এয়ারপোর্ট পিকআপ সব গুছিয়ে দিয়েছে। দেশে ফেরার পরও টেলিমেডিসিনে ফলো-আপ পেয়েছি।`
+        hospitalEn: `Bumrungrad International Hospital, Bangkok`,
+        quote: `হঠাৎ বুকে ব্যথা ও হার্ট ব্লক ধরা পড়ার পর সময় নষ্ট করার সুযোগ ছিল না। AirX Aviation আমাদের মেডিকেল ভিসা, ডাক্তার অ্যাপয়েন্টমেন্ট ও এয়ারপোর্ট পিকআপ সব গুছিয়ে দিয়েছে। দেশে ফেরার পরও টেলিমেডিসিনে ফলো-আপ পেয়েছি।`,
+        quoteEn: `After sudden chest pain and a heart-block diagnosis, time mattered. AirX Aviation coordinated a medical visa, doctor appointment, and airport pickup, with telemedicine follow-up after returning home.`
       },
       {
         id: `story-4`,
         category: `cancer`,
         tag: `বোন ম্যারো ও নিউরো কেয়ার`,
-        patient: `মাইনুর রহমান`,
+        tagEn: `Specialist care and follow-up`,
+        patient: `রোগী ও পরিবারের অভিজ্ঞতা`,
+        patientEn: `Patient and family perspective`,
         role: `জটিল টিউমার ও সার্জারি পরবর্তী ফলো-আপ`,
+        roleEn: `Complex tumor care and post-surgery follow-up`,
         hospital: `নানফাং হাসপাতাল / মেদপার্ক হাব`,
-        quote: `সময়ের সাথে পাল্লা দিয়ে সঠিক হাসপাতাল বেছে নেওয়া আমাদের জন্য কঠিন ছিল। তারা দুটি দেশের সেরা বিশেষজ্ঞের সাথে তুলনামূলক পরামর্শ দিয়ে আমাদের স্বচ্ছ সিদ্ধান্ত নিতে সাহায্য করেছে এবং কোনো লুকানো চার্জ ছাড়াই পুরো যাত্রা পরিচালনা করেছে।`
+        hospitalEn: `Nanfang Hospital / MedPark Hospital`,
+        quote: `সময়ের সাথে পাল্লা দিয়ে সঠিক হাসপাতাল বেছে নেওয়া আমাদের জন্য কঠিন ছিল। তারা দুটি দেশের সেরা বিশেষজ্ঞের সাথে তুলনামূলক পরামর্শ দিয়ে আমাদের স্বচ্ছ সিদ্ধান্ত নিতে সাহায্য করেছে এবং কোনো লুকানো চার্জ ছাড়াই পুরো যাত্রা পরিচালনা করেছে।`,
+        quoteEn: `Choosing a hospital quickly was difficult for our family. Comparing specialist options across two countries helped us understand the choices and coordinate the journey.`
       }
     ];
 
     const I18N = {
       bn: {
+        siteTitle: `AirX Aviation — মেডিকেল ও হলিডে ট্যুরিজম, এয়ার অ্যাম্বুলেন্স ও ভ্রমণ সহায়তা`,
         hotlineLabel: `২৪/৭ জরুরি হটলাইন`,
         navServices: `সেবা সমূহ`,
         navHospitals: `হাসপাতাল হাব`,
@@ -2214,11 +2629,21 @@
         navPackages: `হেলথ প্যাকেজ`,
         navStories: `পেশেন্ট স্টোরিজ`,
         navContact: `যোগাযোগ`,
-        bookBtn: `Book Appointment`,
-        heroBadge: `জরুরি আইসিইউ ও স্ট্র্যাচার এয়ার অ্যাম্বুলেন্স সার্ভিস`,
-        heroSubBn: `জরুরি আইসিইউ ও স্ট্র্যাচার সুবিধা সমৃদ্ধ এয়ার অ্যাম্বুলেন্স এবং বিশ্বমানের মেডিকেল ট্যুরিজম সেবা`,
-        heroLede: `সংকটাপন্ন রোগীদের জন্য ২৪/৭ আইসিইউ এয়ার অ্যাম্বুলেন্স ও মেডিকেল স্ট্র্যাচার ট্রান্সফার থেকে শুরু করে থাইল্যান্ড ও চায়নার ১৫টি শীর্ষস্থানীয় হাসপাতালে বিশেষজ্ঞ ডাক্তার অ্যাপয়েন্টমেন্ট, ইমার্জেন্সি মেডিকেল ভিসা, দোভাষী ও পোস্ট-ট্রিটমেন্ট সহায়তা—সবই এক ছাতার নিচে।`,
-        heroPrimaryCta: `জরুরি এয়ার অ্যাম্বুলেন্স বুক করুন`,
+        bookBtn: `অ্যাপয়েন্টমেন্ট বুক করুন`,
+        bookNowCompact: `বুক`,
+        heroTitle: `চিকিৎসা ও হলিডে যাত্রায় বিশ্বস্ত সহায়তা`,
+        routeDhaka: `ঢাকা (DAC)`,
+        routeOffice: `হেড অফিস ও ডিসপ্যাচ`,
+        routeBangkok: `ব্যাংকক (BKK)`,
+        routeBkkTime: `~২.৫ ঘণ্টা`,
+        routeKunming: `কুংমিং (KMG)`,
+        routeKmgTime: `~২.৩ ঘণ্টা`,
+        routeGuangzhou: `গুয়াংজু (CAN)`,
+        routeCanTime: `~৩.৫ ঘণ্টা`,
+        heroBadge: `মেডিকেল ট্যুরিজম, এয়ার অ্যাম্বুলেন্স ও বিশ্বমানের ভ্রমণ সহায়তা`,
+        heroSubBn: `মেডিকেল ট্যুরিজম, এয়ার অ্যাম্বুলেন্স ও বিশ্বমানের ভ্রমণ সহায়তা`,
+        heroLede: `চিকিৎসার জন্য বিদেশযাত্রা হোক বা আন্তর্জাতিক হলিডে ট্রিপ, ভিসা, এয়ার টিকিট, হোটেল, এয়ারপোর্ট ট্রানজিট এবং ভ্রমণ পরিকল্পনায় সহায়তা নিন। পাশাপাশি থাইল্যান্ড ও চায়নার ১৫টি পার্টনার হাসপাতালে চিকিৎসা সমন্বয়, আর জরুরি প্রয়োজনে ২৪/৭ এয়ার অ্যাম্বুলেন্স ও স্ট্রেচার সাপোর্ট।`,
+        heroPrimaryCta: `মেডিকেল বা হলিডে যাত্রার পরিকল্পনা করুন`,
         heroSecondaryCta: `১৫টি পার্টনার হাসপাতাল দেখুন`,
         quranQuote: `“আর আমি যখন অসুস্থ হই, তিনিই আমাকে আরোগ্য দান করেন।”`,
         quranSource: `— আল-কোরআন, সূরা আশ-শু'আরা (২৬:৮০)`,
@@ -2239,58 +2664,88 @@
         kpi2Label: `আন্তর্জাতিক হাসপাতাল`,
         kpi2Cap: `থাইল্যান্ড ও চায়নার শীর্ষ মেডিকেল সেন্টার`,
         kpi3Label: `পূর্ণাঙ্গ সহায়তা`,
-        kpi3Cap: `ভিসা, ফ্লাইট, হোটেল ও দোভাষী একসাথে`,
+        kpi3Cap: `ভিসা, এয়ার টিকিট, হোটেল ও ট্রানজিট সহায়তা`,
         kpi4Label: `ব্যয়ের স্বচ্ছতা`,
         kpi4Cap: `সরাসরি হাসপাতাল বিল ও জিরো হিডেন চার্জ`,
-        servicesHeading: `রোগীর প্রয়োজনে পূর্ণাঙ্গ ৯টি মেডিকেল ও এভিয়েশন সেবা`,
-        servicesLede: `ইমার্জেন্সি এয়ার অ্যাম্বুলেন্স থেকে শুরু করে চিকিৎসা শেষে নিরাপদ প্রত্যাবর্তন—প্রতিটি ধাপে পেশাদার মেডিকেল লজিস্টিকস সহায়তা।`,
-        srvFilterAll: `সকল সেবা (৯)`,
+        servicesHeading: `চিকিৎসা ও আন্তর্জাতিক ভ্রমণের জন্য ১০টি সমন্বিত সেবা`,
+        servicesLede: `মেডিকেল ট্যুরিজম ও হলিডে ভ্রমণের জন্য ভিসা, এয়ার টিকিট, হোটেল ও এয়ারপোর্ট ট্রানজিট থেকে চিকিৎসা ও এভিয়েশন সহায়তা পর্যন্ত।`,
+        srvFilterAll: `সকল সেবা (১০)`,
         srvFilterAviation: `এয়ার অ্যাম্বুলেন্স ও এভিয়েশন`,
         srvFilterMedical: `চিকিৎসা ও ভিসা সহায়তা`,
-        srvFilterCare: `থাকা, দোভাষী ও ফলো-আপ`,
+        srvFilterCare: `থাকা, ভ্রমণ ও ফলো-আপ`,
         hospitalsHeading: `থাইল্যান্ড ও চায়নার ১৫টি আন্তর্জাতিক পার্টনার হাসপাতাল`,
         hospitalsLede: `ব্যাংকক, গুয়াংজু ও কুংমিং-এর শীর্ষস্থানীয় সরকারি ও আন্তর্জাতিক অ্যাক্রেডিটেড হাসপাতালে সরাসরি অ্যাপয়েন্টমেন্ট ও রেফারেল সুবিধা।`,
         hospFilterAll: `সকল হাব (১৫)`,
         hospFilterThai: `থাইল্যান্ড — ব্যাংকক (৬)`,
         hospFilterChina: `চায়না — গুয়াংজু ও কুংমিং (৯)`,
         hospSpotlightCta: `এই হাসপাতালে অ্যাপয়েন্টমেন্ট নিন`,
-        journeyHeading: `৪-ধাপের সহজ ও নিরাপদ পেশেন্ট জার্নি`,
-        journeyLede: `মেডিকেল রিপোর্ট জমা দেওয়া থেকে শুরু করে চিকিৎসা শেষে নিরাপদে দেশে ফেরা—প্রতিটি ধাপ দেখুন।`,
-        step1Title: `ধাপ ১: মেডিকেল ফাইল সাবমিশন`,
-        step1Sub: `রিপোর্ট পর্যালোচনা ও জরুরি অবস্থা মূল্যায়ন`,
-        step2Title: `ধাপ ২: ডাক্তার নির্বাচন ও ব্যয় পরিকল্পনা`,
-        step2Sub: `বিশেষজ্ঞ মতামত, টেলিমেডিসিন ও স্বচ্ছ কোটেশন`,
-        step3Title: `ধাপ ৩: ভিসা ও ফ্লাইট লজিস্টিকস`,
-        step3Sub: `ভিসা, এয়ার অ্যাম্বুলেন্স/স্ট্র্যাচার ও হোটেল বুকিং`,
-        step4Title: `ধাপ ৪: চিকিৎসা ও নিরাপদ প্রত্যাবর্তন`,
-        step4Sub: `দোভাষীসহ চিকিৎসা, ডিসচার্জ ও ফলো-আপ কেয়ার`,
+        servicesFilterLabel: `সেবার ধরন অনুযায়ী ফিল্টার করুন`,
+        hospitalFilterLabel: `দেশ অনুযায়ী হাসপাতাল ফিল্টার করুন`,
+        storyFilterLabel: `রোগী সহায়তার উদাহরণ ফিল্টার করুন`,
+        partnerImageryLabel: `চিকিৎসা সহায়তা ও যাত্রার ছবি`,
+        routeGraphicLabel: `ঢাকা থেকে ব্যাংকক, গুয়াংজু ও কুংমিংয়ের ফ্লাইট রুট`,
+        primaryNavigation: `প্রধান নেভিগেশন`,
+        languageSelection: `ভাষা নির্বাচন`,
+        journeyAria: `চিকিৎসা যাত্রার তিনটি ধাপ`,
+        journeyHeading: `আপনার চিকিৎসা যাত্রা, তিনটি সহজ ধাপে`,
+        journeyLede: `রিপোর্ট শেয়ার থেকে চিকিৎসা পর্যন্ত—প্রতিটি পরবর্তী পদক্ষেপ পরিষ্কার।`,
+        step1Title: `মেডিকেল রিপোর্ট শেয়ার করুন`,
+        step1Sub: `আপনার প্রয়োজন জানাতে আমাদের সাথে যোগাযোগ করুন।`,
+        step2Title: `ভিসা ও অ্যাপয়েন্টমেন্ট`,
+        step2Sub: `পছন্দের হাসপাতাল, চিকিৎসক ও ভ্রমণ-পরিকল্পনা সমন্বয় করুন।`,
+        step3Title: `যাত্রা ও চিকিৎসা সহায়তা`,
+        step3Sub: `যাত্রার আগে থেকে চিকিৎসা ও পরবর্তী সহায়তা পান।`,
         packagesHeading: `বিশেষ হেলথ প্যাকেজ ও ডায়াগনস্টিক প্রমোশন`,
         packagesLede: `থাইল্যান্ড ও চায়নার পার্টনার হাসপাতালের নির্ধারিত চেকআপ, ডায়াগনস্টিক ও মেডিকেল ট্রান্সফার প্যাকেজসমূহ।`,
-        storiesHeading: `পেশেন্ট স্টোরিজ ও সাকসেস টেস্টিমোনিয়ালস`,
-        storiesLede: `হৃদরোগ, ক্যানসার এবং জরুরি এয়ার অ্যাম্বুলেন্স স্থানান্তরের মাধ্যমে সুস্থ হয়ে ওঠা রোগী ও পরিবারের বাস্তব অভিজ্ঞতা।`,
+        storiesHeading: `রোগী সহায়তার উদাহরণ`,
+        storiesLede: `এয়ার অ্যাম্বুলেন্স, হৃদরোগ ও ক্যানসার-সেবার বিভিন্ন সমন্বয় পরিস্থিতি।`,
         storyFilterAll: `সব অভিজ্ঞতা`,
         storyFilterAir: `এয়ার অ্যাম্বুলেন্স`,
         storyFilterCancer: `ক্যানসার চিকিৎসা`,
         storyFilterCardiac: `হৃদরোগ ও সার্জারি`,
-        bookingHeading: `কুইক বুকিং ও মেডিকেল ডকুমেন্ট আপলোড`,
-        bookingLede: `রোগীর তথ্য ও মেডিকেল রিপোর্ট যুক্ত করুন; আমাদের মেডিকেল কনসালটেন্সি ও এয়ার অ্যাম্বুলেন্স ডিসপ্যাচ টিম দ্রুত যোগাযোগ করবে।`,
-        lblName: `রোগীর পূর্ণ নাম *`,
-        lblPhone: `ফোন নম্বর *`,
-        lblWhatsapp: `হোয়াটসঅ্যাপ নম্বর`,
-        lblHub: `পছন্দের গন্তব্য / হাসপাতাল`,
-        lblService: `প্রয়োজনীয় সেবার ধরন *`,
-        lblNotes: `রোগের সংক্ষিপ্ত বিবরণ ও জরুরি নোট`,
-        lblFiles: `মেডিকেল ডকুমেন্ট আপলোড (প্রেসক্রিপশন / রিপোর্ট / পাসপোর্ট কপি)`,
-        dropText: `ফাইল নির্বাচন করতে ক্লিক করুন অথবা এখানে ড্র্যাগ করে ছাড়ুন`,
-        dropHint: `সমর্থিত ফরম্যাট: PDF, JPG, PNG, DOC (শুধুমাত্র ফাইলের মেটাডাটা সংরক্ষিত হয়)`,
-        submitBtn: `আবেদন ও রিপোর্ট জমা দিন`,
-        resetBtn: `ফর্ম রিসেট করুন`,
-        summaryTitle: `লাইভ বুকিং সারাংশ`,
-        draftSaved: `অটো-সেভড`,
-        downloadBrief: `রিকোয়েস্ট সামারি ডাউনলোড (.txt)`,
-        urgentDeskTitle: `জরুরি এয়ার অ্যাম্বুলেন্স ডিসপ্যাচ ডেস্ক`,
-        urgentDeskDesc: `আইসিইউ রোগী স্থানান্তরের জন্য সরাসরি তেজগাঁও হেড অফিস হটলাইনে কল বা হোয়াটসঅ্যাপ করুন:`,
-        proprietorLabel: `স্বত্বাধিকারী (Proprietor):`,
+        bookingHeading: `একটি ছোট অনুরোধ পাঠান`,
+        bookingLede: `কয়েকটি তথ্য দিন, তারপর আপনার পছন্দের মাধ্যমে AirX Aviation-এর সাথে যোগাযোগ করুন।`,
+        contactCtaHeading: `যাত্রার পরিকল্পনায় সহায়তা দরকার?`,
+        contactCtaLede: `ফোন বা WhatsApp-এ AirX Aviation-এর সাথে সরাসরি কথা বলুন।`,
+        lblPhone: `আপনার ফোন নম্বর *`,
+        phoneHint: `বাংলাদেশি মোবাইল নম্বর দিন।`,
+        lblHub: `পছন্দের গন্তব্য`,
+        hubUndecided: `এখনও ঠিক করিনি`,
+        hubThailand: `থাইল্যান্ড`,
+        hubChina: `চীন`,
+        lblService: `আপনার কী ধরনের সহায়তা দরকার?`,
+        bookingServiceAir: `এয়ার অ্যাম্বুলেন্স ও ফ্লাইট সহায়তা`,
+        bookingServiceMedical: `হাসপাতাল ও ডাক্তার অ্যাপয়েন্টমেন্ট`,
+        bookingServiceVisa: `ভিসা ও ভ্রমণ সমন্বয়`,
+        bookingServiceTourism: `হলিডে ট্যুরিজম ও এয়ার টিকিটিং`,
+        bookingServiceOther: `অন্যান্য সেবা`,
+        privacyNote: `এই ফর্মে মেডিকেল রিপোর্ট বা সংবেদনশীল তথ্য দেবেন না। যোগাযোগ শুরু হলে নিরাপদভাবে রিপোর্ট শেয়ার করুন।`,
+        bookingSendWa: `WhatsApp-এ পাঠান`,
+        bookingAlternateWa: `বিকল্প WhatsApp নম্বরে পাঠান`,
+        bookingEmail: `ইমেইলে পাঠান`,
+        bookingNextEyebrow: `পরবর্তী ধাপ`,
+        bookingNextTitle: `আপনার অনুরোধ, আপনার নিয়ন্ত্রণে`,
+        bookingNextDesc: `নম্বর বা ইমেইল বেছে নিলে একটি বার্তা তৈরি হবে। আপনি নিজে পাঠানোর আগে তা দেখে নিতে পারবেন।`,
+        bookingCallTitle: `সরাসরি যোগাযোগ`,
+        bookingPhoneError: `সঠিক বাংলাদেশি মোবাইল নম্বর দিন।`,
+        bookingChannelError: `যোগাযোগের মাধ্যম বেছে নিন।`,
+        bookingSent: `বার্তা প্রস্তুত। WhatsApp বা ইমেইলে পাঠানোর আগে তথ্য দেখে নিন।`,
+        briefDownloaded: `মেডিকেল ব্রিফ ডাউনলোড হয়েছে।`,
+        downloadBrief: `মেডিকেল ব্রিফ ডাউনলোড`,
+        downloadUnavailable: `এই ব্রাউজারে ডাউনলোড শুরু করা যায়নি। আবার চেষ্টা করুন।`,
+        menuOpenLabel: `মেনু খুলুন`,
+        menuCloseLabel: `মেনু বন্ধ করুন`,
+        dockWhatsApp: `WhatsApp`,
+        dockCall: `এখনই কল`,
+        dockBook: `এখনই বুক করুন`,
+        quickActionsAria: `দ্রুত যোগাযোগের বিকল্প`,
+        bookingAsideAria: `AirX Aviation-এর সাথে যোগাযোগ`,
+        packageCta: `প্যাকেজ সম্পর্কে জানতে যোগাযোগ করুন`,
+        hospSearchPlaceholder: `হাসপাতাল, শহর বা বিশেষত্ব খুঁজুন`,
+        hospSearchLabel: `হাসপাতাল, শহর বা বিশেষত্ব খুঁজুন`,
+        emptyHospitalsTitle: `কোনো হাসপাতাল পাওয়া যায়নি`,
+        emptyHospitalsHint: `অন্য শব্দ দিয়ে খুঁজুন অথবা সব হাসপাতাল দেখুন।`,
+        hospitalCardCta: `হাসপাতাল বেছে নিন`,
         footerOfficeTitle: `হেড অফিস ও সরাসরি যোগাযোগ (ঢাকা)`,
         addressLabel: `ঠিকানা:`,
         phoneLabel: `ফোন ও হোয়াটসঅ্যাপ:`,
@@ -2298,6 +2753,7 @@
         footerLinksTitle: `দ্রুত নেভিগেশন`
       },
       en: {
+        siteTitle: `AirX Aviation — Medical & Holiday Tourism, Air Ambulance & Travel Support`,
         hotlineLabel: `24/7 Emergency Hotline`,
         navServices: `Services`,
         navHospitals: `Hospitals`,
@@ -2306,10 +2762,20 @@
         navStories: `Patient Stories`,
         navContact: `Contact`,
         bookBtn: `Book Appointment`,
-        heroBadge: `24/7 ICU & Stretcher Air Ambulance Service`,
-        heroSubBn: `Rapid ICU Air Ambulance, Medical Stretcher Transfer & Global Healthcare Consultancy`,
-        heroLede: `From critical ICU air ambulance and commercial stretcher clearances to specialist doctor appointments across 15 leading hospitals in Thailand and China, medical visas, interpreters, and post-treatment follow-ups—coordinated with care.`,
-        heroPrimaryCta: `Request Air Ambulance / Booking`,
+        bookNowCompact: `Book`,
+        heroTitle: `Medical & Holiday Travel, Made Easier`,
+        routeDhaka: `Dhaka (DAC)`,
+        routeOffice: `Head office & dispatch`,
+        routeBangkok: `Bangkok (BKK)`,
+        routeBkkTime: `~2.5 hours`,
+        routeKunming: `Kunming (KMG)`,
+        routeKmgTime: `~2.3 hours`,
+        routeGuangzhou: `Guangzhou (CAN)`,
+        routeCanTime: `~3.5 hours`,
+        heroBadge: `Medical Tourism, Air Ambulance & Global Travel Solutions`,
+        heroSubBn: `Medical Tourism, Air Ambulance & Global Travel Solutions`,
+        heroLede: `Whether you are traveling abroad for treatment or planning an international holiday, get support with visas, air tickets, hotels, airport transit, and travel planning. We also coordinate care across 15 partner hospitals in Thailand and China, with 24/7 air ambulance and stretcher support for urgent needs.`,
+        heroPrimaryCta: `Plan Medical or Holiday Travel`,
         heroSecondaryCta: `Explore 15 Partner Hospitals`,
         quranQuote: `“And when I am ill, it is He who cures me.”`,
         quranSource: `— Al-Qur'an, Surah Ash-Shu'ara (26:80)`,
@@ -2330,58 +2796,88 @@
         kpi2Label: `International Hubs`,
         kpi2Cap: `Top Accredited Hospitals in Thailand & China`,
         kpi3Label: `Complete Support`,
-        kpi3Cap: `Visa, Flight, Hotel & Interpreter Together`,
+        kpi3Cap: `Visa, Air Tickets, Hotels & Transit Support`,
         kpi4Label: `Cost Transparency`,
         kpi4Cap: `Direct Hospital Billing & Zero Hidden Fees`,
-        servicesHeading: `Complete 9-Service Medical & Aviation Care Gallery`,
-        servicesLede: `End-to-end medical travel and aviation logistics designed for critical patients and international families.`,
-        srvFilterAll: `All Services (9)`,
+        servicesHeading: `10 Coordinated Services for Medical & Global Travel`,
+        servicesLede: `Medical tourism and holiday travel, from visas, air tickets, hotels, and airport transit to medical and aviation support.`,
+        srvFilterAll: `All Services (10)`,
         srvFilterAviation: `Air Ambulance & Aviation`,
         srvFilterMedical: `Medical & Visa Support`,
-        srvFilterCare: `Stay, Interpreter & Follow-up`,
+        srvFilterCare: `Stay, Travel & Follow-up`,
         hospitalsHeading: `15 International Partner Hospitals in Thailand & China`,
         hospitalsLede: `Direct specialist referrals across Bangkok, Guangzhou, and Kunming's premier accredited and public medical institutions.`,
         hospFilterAll: `All Hubs (15)`,
         hospFilterThai: `Thailand — Bangkok (6)`,
         hospFilterChina: `China — Guangzhou & Kunming (9)`,
         hospSpotlightCta: `Book Appointment Here`,
-        journeyHeading: `4-Step Guided Patient Journey`,
-        journeyLede: `From submitting medical files to safe recovery and return home—every step handled transparently.`,
-        step1Title: `Step 1: Medical File Submission`,
-        step1Sub: `Report evaluation & emergency readiness check`,
-        step2Title: `Step 2: Doctor Selection & Plan`,
-        step2Sub: `Specialist opinion, telemedicine & clear cost`,
-        step3Title: `Step 3: Visa & Flight Logistics`,
-        step3Sub: `Medical visa, air ambulance/stretcher & hotel`,
-        step4Title: `Step 4: Treatment & Safe Return`,
-        step4Sub: `Interpreter care, discharge & post-care follow-up`,
+        servicesFilterLabel: `Filter services by category`,
+        hospitalFilterLabel: `Filter hospitals by country`,
+        storyFilterLabel: `Filter patient support examples`,
+        partnerImageryLabel: `Medical care and travel imagery`,
+        routeGraphicLabel: `Flight routes from Dhaka to Bangkok, Guangzhou, and Kunming`,
+        primaryNavigation: `Primary navigation`,
+        languageSelection: `Language selection`,
+        journeyAria: `Three steps in the medical travel journey`,
+        journeyHeading: `Your medical journey in three clear steps`,
+        journeyLede: `From sharing reports to treatment support, know what comes next.`,
+        step1Title: `Share medical reports`,
+        step1Sub: `Contact the team and explain the support you need.`,
+        step2Title: `Visa & appointment`,
+        step2Sub: `Coordinate a hospital, doctor appointment, and travel plan.`,
+        step3Title: `Travel & treatment support`,
+        step3Sub: `Get coordination before travel, during treatment, and afterward.`,
         packagesHeading: `Special Health Packages & Diagnostic Promotions`,
         packagesLede: `Curated diagnostic imaging, executive checkups, precision oncology, and ICU evacuation packages.`,
-        storiesHeading: `Patient Stories & Recovery Testimonials`,
-        storiesLede: `Real recovery journeys spanning air ambulance evacuations, cardiac interventions, and oncology care.`,
+        storiesHeading: `Patient support examples`,
+        storiesLede: `Examples of coordination for air ambulance, cardiac, and cancer-care scenarios.`,
         storyFilterAll: `All Stories`,
         storyFilterAir: `Air Ambulance`,
         storyFilterCancer: `Cancer Care`,
         storyFilterCardiac: `Cardiac & Surgery`,
-        bookingHeading: `Quick Booking & Medical Document Upload`,
-        bookingLede: `Submit patient details and medical reports for rapid review by our consultancy and aviation dispatch team.`,
-        lblName: `Patient Full Name *`,
-        lblPhone: `Phone Number *`,
-        lblWhatsapp: `WhatsApp Number`,
-        lblHub: `Preferred Destination / Hospital`,
-        lblService: `Required Service *`,
-        lblNotes: `Medical Summary & Urgent Notes`,
-        lblFiles: `Upload Medical Documents (Prescription / Reports / Passport)`,
-        dropText: `Click to choose files or drag and drop here`,
-        dropHint: `Supported formats: PDF, JPG, PNG, DOC (File metadata only saved locally)`,
-        submitBtn: `Submit Request & Reports`,
-        resetBtn: `Reset Form`,
-        summaryTitle: `Live Booking Summary`,
-        draftSaved: `Auto-saved`,
-        downloadBrief: `Download Request Brief (.txt)`,
-        urgentDeskTitle: `Urgent Air Ambulance Dispatch Desk`,
-        urgentDeskDesc: `Call or WhatsApp our Tejgaon Dhaka Head Office hotline directly for ICU patient evacuation:`,
-        proprietorLabel: `Proprietor:`,
+        bookingHeading: `Send a quick request`,
+        bookingLede: `Share a few details, then choose how to contact AirX Aviation.`,
+        contactCtaHeading: `Need help planning your journey?`,
+        contactCtaLede: `Talk directly with AirX Aviation by phone or WhatsApp.`,
+        lblPhone: `Your phone number *`,
+        phoneHint: `Enter a Bangladesh mobile number.`,
+        lblHub: `Preferred destination`,
+        hubUndecided: `Not decided yet`,
+        hubThailand: `Thailand`,
+        hubChina: `China`,
+        lblService: `What kind of support do you need?`,
+        bookingServiceAir: `Air ambulance & flight support`,
+        bookingServiceMedical: `Hospital & doctor appointment`,
+        bookingServiceVisa: `Visa & travel coordination`,
+        bookingServiceTourism: `Holiday tourism & air ticketing`,
+        bookingServiceOther: `Other services`,
+        privacyNote: `Do not enter medical reports or sensitive details here. Share reports privately after you have contacted the team.`,
+        bookingSendWa: `Send on WhatsApp`,
+        bookingAlternateWa: `Use alternate WhatsApp`,
+        bookingEmail: `Send by email`,
+        bookingNextEyebrow: `Next step`,
+        bookingNextTitle: `You stay in control`,
+        bookingNextDesc: `Choose WhatsApp or email to prepare a message. Review it yourself before sending.`,
+        bookingCallTitle: `Contact directly`,
+        bookingPhoneError: `Enter a valid Bangladesh mobile number.`,
+        bookingChannelError: `Choose a contact method.`,
+        bookingSent: `Your message is ready. Review it before sending in WhatsApp or email.`,
+        briefDownloaded: `Your medical brief has been downloaded.`,
+        downloadBrief: `Download medical brief`,
+        downloadUnavailable: `This browser could not start the download. Please try again.`,
+        menuOpenLabel: `Open menu`,
+        menuCloseLabel: `Close menu`,
+        dockWhatsApp: `WhatsApp`,
+        dockCall: `Call now`,
+        dockBook: `Book now`,
+        quickActionsAria: `Quick contact options`,
+        bookingAsideAria: `Contact AirX Aviation`,
+        packageCta: `Ask about this package`,
+        hospSearchPlaceholder: `Search a hospital, city, or specialty`,
+        hospSearchLabel: `Search a hospital, city, or specialty`,
+        emptyHospitalsTitle: `No hospitals found`,
+        emptyHospitalsHint: `Try another search or show all hospitals.`,
+        hospitalCardCta: `Select hospital`,
         footerOfficeTitle: `Head Office & Direct Contact (Dhaka)`,
         addressLabel: `Address:`,
         phoneLabel: `Phone & WhatsApp:`,
@@ -2397,10 +2893,12 @@
         navStories: `قصص المرضى`,
         navContact: `اتصل بنا`,
         bookBtn: `احجز موعدًا`,
-        heroBadge: `خدمة الإسعاف الجوي بالعناية المركزة والنقالة الطبية`,
-        heroSubBn: `إسعاف جوي مجهز بالعناية المركزة ونقل المرضى واستشارات السياحة العلاجية الدولية`,
-        heroLede: `من الإخلاء الجوي الطارئ بالعناية المركزة وتنسيق النقالة الطبية إلى حجز المواعيد في ١٥ مستشفى رائدًا في تايلاند والصين، والتأشيرات الطبية، والمترجمين، والرعاية بعد العلاج.`,
-        heroPrimaryCta: `اطلب إسعافًا جويًا أو موعدًا`,
+        bookNowCompact: `احجز`,
+        heroTitle: `تنسيق موثوق للسفر العلاجي والترفيهي`,
+        heroBadge: `السياحة العلاجية والإسعاف الجوي وحلول السفر الدولية`,
+        heroSubBn: `السياحة العلاجية والإسعاف الجوي وحلول السفر الدولية`,
+        heroLede: `سواء كان السفر للعلاج أو لقضاء عطلة دولية، نوفر المساعدة في التأشيرات وتذاكر الطيران والفنادق والتنقل من المطار. كما ننسق الرعاية في ١٥ مستشفى شريكًا في تايلاند والصين، مع دعم الإسعاف الجوي والنقالة الطبية للحالات العاجلة.`,
+        heroPrimaryCta: `خطط لرحلة علاجية أو سياحية`,
         heroSecondaryCta: `استكشف ١٥ مستشفى شريكًا`,
         quranQuote: `“وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ”`,
         quranSource: `— القرآن الكريم، سورة الشعراء (٢٦:٨٠)`,
@@ -2421,15 +2919,15 @@
         kpi2Label: `مستشفيات دولية`,
         kpi2Cap: `أفضل المراكز في تايلاند والصين`,
         kpi3Label: `دعم متكامل`,
-        kpi3Cap: `التأشيرة والطيران والفندق والمترجم`,
+        kpi3Cap: `التأشيرات وتذاكر الطيران والفنادق والتنقل`,
         kpi4Label: `شفافية التكلفة`,
         kpi4Cap: `فواتير المستشفى مباشرة دون رسوم خفية`,
-        servicesHeading: `٩ خدمات طبية وجوية متكاملة لرعاية المرضى`,
-        servicesLede: `دعم طبي ولوجستي متكامل من لحظة الطوارئ وحتى العودة الآمنة إلى الوطن.`,
-        srvFilterAll: `جميع الخدمات (٩)`,
+        servicesHeading: `١٠ خدمات منسقة للسياحة العلاجية والسفر الدولي`,
+        servicesLede: `السياحة العلاجية والعطلات الدولية، من التأشيرات وتذاكر الطيران والفنادق إلى الدعم الطبي والجوي.`,
+        srvFilterAll: `جميع الخدمات (١٠)`,
         srvFilterAviation: `الإسعاف الجوي والطيران`,
         srvFilterMedical: `الاستشارة والتأشيرة الطبية`,
-        srvFilterCare: `الإقامة والترجمة والمتابعة`,
+        srvFilterCare: `الإقامة والسفر والمتابعة`,
         hospitalsHeading: `١٥ مستشفى دوليًا شريكًا في تايلاند والصين`,
         hospitalsLede: `إحالات مباشرة إلى نخبة المستشفيات المعتمدة في بانكوك وقوانغتشو وكونمينغ.`,
         hospFilterAll: `جميع المراكز (١٥)`,
@@ -2456,11 +2954,14 @@
         storyFilterCardiac: `القلب والجراحة`,
         bookingHeading: `الحجز السريع ورفع التقارير الطبية`,
         bookingLede: `أدخل بيانات المريض وأرفق التقارير الطبية للتنسيق الفوري مع فريقنا الطبي.`,
+        contactCtaHeading: `هل تحتاج إلى مساعدة في تخطيط رحلتك؟`,
+        contactCtaLede: `تواصل مباشرة مع AirX Aviation عبر الهاتف أو WhatsApp.`,
         lblName: `اسم المريض الكامل *`,
         lblPhone: `رقم الهاتف *`,
         lblWhatsapp: `رقم الواتساب`,
         lblHub: `الوجهة / المستشفى المفضل`,
         lblService: `نوع الخدمة المطلوبة *`,
+        bookingServiceTourism: `السياحة الترفيهية وتذاكر الطيران`,
         lblNotes: `ملخص الحالة الطبية والملاحظات العاجلة`,
         lblFiles: `رفع التقارير الطبية (روشتة / فحوصات / جواز السفر)`,
         dropText: `انقر لاختيار الملفات أو اسحبها وأفلتها هنا`,
@@ -2488,17 +2989,9 @@
       hospitalFilter: `all`,
       hospitalSearch: ``,
       selectedHospitalId: `bumrungrad`,
-      journeyStep: 0,
-      storyFilter: `all`,
-      uploadedFiles: [],
-      draft: {
-        name: ``,
-        phone: ``,
-        whatsapp: ``,
-        hub: `থাইল্যান্ড — ব্যাংকক হাব`,
-        service: `ইমার্জেন্সি এয়ার অ্যাম্বুলেন্স`,
-        notes: ``
-      }
+      requestedHospitalId: ``,
+      selectedPackageId: ``,
+      storyFilter: `all`
     };
 
     /* --- Rendering Functions --- */
@@ -2529,7 +3022,7 @@
             </div>
             <div class="service-footer">
               <span style="font-size:var(--label-size); color:var(--on-surface-variant); font-weight:600;">AirX Care</span>
-              <button type="button" class="btn btn-subtle btn-sm" onclick="selectServiceAndScroll('${s.titleBn}')">
+              <button type="button" class="btn btn-subtle btn-sm" onclick="selectServiceAndScroll('${s.id}')">
                 <span>${selectTxt}</span>
                 <i data-lucide="arrow-up-right" aria-hidden="true"></i>
               </button>
@@ -2560,7 +3053,8 @@
       const q = appState.hospitalSearch.trim().toLowerCase();
       const filtered = HOSPITALS.filter(h => {
         const matchHub = appState.hospitalFilter === `all` || h.hub === appState.hospitalFilter;
-        const haystack = `${h.nameBn} ${h.nameEn} ${h.city} ${h.specialty}`.toLowerCase();
+        const english = HOSPITAL_EN[h.id] || {};
+        const haystack = `${h.nameBn} ${h.nameEn} ${h.city} ${h.specialty} ${english.city || ``} ${english.specialty || ``}`.toLowerCase();
         const matchQuery = !q || haystack.includes(q);
         return matchHub && matchQuery;
       });
@@ -2568,8 +3062,8 @@
       if (filtered.length === 0) {
         grid.innerHTML = `
           <div class="status-card" style="grid-column:1/-1;">
-            <p style="margin:0; font-weight:700;">কোনো হাসপাতাল পাওয়া যায়নি</p>
-            <p style="margin:var(--space-xs) 0 0 0; color:var(--on-surface-variant);">অনুগ্রহ করে সার্চ শব্দ পরিবর্তন করুন অথবা "সকল হাব (১৫)" ফিল্টার নির্বাচন করুন।</p>
+            <p style="margin:0; font-weight:700;">${I18N[appState.lang].emptyHospitalsTitle}</p>
+            <p style="margin:var(--space-xs) 0 0 0; color:var(--on-surface-variant);">${I18N[appState.lang].emptyHospitalsHint}</p>
           </div>
         `;
         return;
@@ -2577,7 +3071,11 @@
 
       grid.innerHTML = filtered.map(h => {
         const isSelected = h.id === appState.selectedHospitalId;
-        const hubLabel = h.hub === `thailand` ? `Thailand` : `China`;
+        const english = HOSPITAL_EN[h.id] || {};
+        const city = appState.lang === `en` ? english.city || h.city : h.city;
+        const specialty = appState.lang === `en` ? english.specialty || h.specialty : h.specialty;
+        const name = appState.lang === `en` ? h.nameEn : h.nameBn;
+        const hubLabel = h.hub === `thailand` ? I18N[appState.lang].hubThailand : I18N[appState.lang].hubChina;
         const crest = h.logo
           ? `<img src="${h.logo}" alt="${h.nameEn} logo">`
           : buildHospitalCrestSvg(h);
@@ -2587,20 +3085,19 @@
               <div class="hospital-top">
                 <div class="hospital-crest">${crest}</div>
                 <div>
-                  <h3 class="hospital-name-bn">${h.nameBn}</h3>
-                  <div class="hospital-name-en">${h.nameEn}</div>
+                  <h3 class="hospital-name-bn">${name}</h3>
                 </div>
               </div>
               <div class="hospital-meta" style="margin-top:var(--space-sm);">
-                <span class="chip" data-status="${h.hub === `thailand` ? `info` : `ok`}">${h.city}</span>
+                <span class="chip" data-status="info">${city}</span>
                 <span class="chip" data-status="warn">${hubLabel}</span>
               </div>
-              <p class="hospital-specialty" style="margin-top:var(--space-sm);">${h.specialty}</p>
+              <p class="hospital-specialty" style="margin-top:var(--space-sm);">${specialty}</p>
             </div>
             <div style="padding-top:var(--space-sm); border-top:1px solid var(--outline-variant); display:flex; justify-content:space-between; align-items:center;">
-              <button type="button" class="btn btn-subtle btn-sm" style="width:100%;" onclick="selectHospital('${h.id}')">
+              <button type="button" class="btn btn-subtle btn-sm" style="width:100%;" aria-pressed="${isSelected}" onclick="selectHospital('${h.id}')">
                 <i data-lucide="building-2" aria-hidden="true"></i>
-                <span>বিবরণ ও অ্যাপয়েন্টমেন্ট</span>
+                <span>${I18N[appState.lang].hospitalCardCta}</span>
               </button>
             </div>
           </article>
@@ -2614,52 +3111,40 @@
     function renderHospitalSpotlight() {
       const h = HOSPITALS.find(item => item.id === appState.selectedHospitalId) || HOSPITALS[0];
       if (!h) return;
+      const english = HOSPITAL_EN[h.id] || {};
+      const city = appState.lang === `en` ? english.city || h.city : h.city;
+      const specialty = appState.lang === `en` ? english.specialty || h.specialty : h.specialty;
+      const name = appState.lang === `en` ? h.nameEn : h.nameBn;
       const hubEl = document.getElementById(`spotlight-hub`);
       const titleEl = document.getElementById(`spotlight-title`);
       const descEl = document.getElementById(`spotlight-desc`);
-      if (hubEl) hubEl.textContent = h.city;
-      if (titleEl) titleEl.textContent = `${h.nameEn} (${h.nameBn})`;
-      if (descEl) descEl.textContent = `${h.specialty}। দ্রুত মেডিকেল ভিসা আমন্ত্রণপত্র, এয়ার অ্যাম্বুলেন্স সমন্বয় ও দোভাষী সহায়তা উপলব্ধ।`;
-    }
-
-    function renderJourneyStep() {
-      const panel = document.getElementById(`journey-detail-panel`);
-      if (!panel) return;
-      const step = JOURNEY_STEPS[appState.journeyStep] || JOURNEY_STEPS[0];
-
-      panel.innerHTML = `
-        <span class="chip" data-status="info">${step.badge}</span>
-        <h3 style="font-family:var(--font-headline); font-weight:800; font-size:1.4rem; margin:var(--space-sm) 0;">${step.title}</h3>
-        <p style="margin:0; color:var(--on-surface-variant);">${step.desc}</p>
-        <ul class="journey-checklist">
-          ${step.checklist.map(item => `
-            <li>
-              <i data-lucide="check-circle-2" style="color:var(--tertiary); flex-shrink:0; margin-top:3px;" aria-hidden="true"></i>
-              <span>${item}</span>
-            </li>
-          `).join(``)}
-        </ul>
-      `;
-      refreshIcons();
+      if (hubEl) hubEl.textContent = city;
+      if (titleEl) titleEl.textContent = name;
+      if (descEl) {
+        descEl.textContent = appState.lang === `en`
+          ? `${specialty}. Contact the team about visa, air-ambulance, and interpreter coordination.`
+          : `${specialty}। ভিসা, এয়ার অ্যাম্বুলেন্স ও দোভাষী সমন্বয় সম্পর্কে জানতে যোগাযোগ করুন।`;
+      }
     }
 
     function renderPackages() {
       const grid = document.getElementById(`packages-grid`);
       if (!grid) return;
 
+      const english = appState.lang === `en`;
       grid.innerHTML = PACKAGES.map(pkg => `
         <article class="package-card">
           <div>
-            <span class="chip" data-status="ok">${pkg.tag}</span>
-            <h3 class="package-title">${pkg.title}</h3>
-            <div class="package-hospital">${pkg.hospital}</div>
+            <span class="chip" data-status="info">${english ? pkg.tagEn : pkg.tag}</span>
+            <h3 class="package-title">${english ? pkg.title : pkg.titleBn}</h3>
+            <div class="package-hospital">${english ? pkg.hospitalEn : pkg.hospital}</div>
             <ul class="package-points">
-              ${pkg.points.map(pt => `<li>${pt}</li>`).join(``)}
+              ${(english ? pkg.pointsEn : pkg.points).map(pt => `<li>${pt}</li>`).join(``)}
             </ul>
           </div>
-          <button type="button" class="btn btn-secondary btn-sm" onclick="selectPackageForBooking('${pkg.title}')">
+          <button type="button" class="btn btn-secondary btn-sm" onclick="selectPackageForBooking('${pkg.id}')">
             <i data-lucide="clipboard-check" aria-hidden="true"></i>
-            <span>প্যাকেজ সম্পর্কে জানুন</span>
+            <span>${I18N[appState.lang].packageCta}</span>
           </button>
         </article>
       `).join(``);
@@ -2672,59 +3157,22 @@
       if (!grid) return;
 
       const filtered = STORIES.filter(st => appState.storyFilter === `all` || st.category === appState.storyFilter);
+      const english = appState.lang === `en`;
 
       grid.innerHTML = filtered.map(st => `
         <article class="story-card">
           <div>
-            <span class="chip" data-status="ok">${st.tag}</span>
-            <blockquote class="story-quote" style="margin-top:var(--space-md);">“${st.quote}”</blockquote>
+            <span class="chip" data-status="info">${english ? st.tagEn : st.tag}</span>
+            <blockquote class="story-quote" style="margin-top:var(--space-md);">“${english ? st.quoteEn : st.quote}”</blockquote>
           </div>
           <div class="story-author-row">
             <div>
-              <div class="story-author">${st.patient}</div>
-              <div class="story-meta">${st.role} • ${st.hospital}</div>
+              <div class="story-author">${english ? st.patientEn : st.patient}</div>
+              <div class="story-meta">${english ? `${st.roleEn} • ${st.hospitalEn}` : `${st.role} • ${st.hospital}`}</div>
             </div>
-            <span class="chip" data-status="info">যাচাইকৃত</span>
           </div>
         </article>
       `).join(``);
-    }
-
-    function renderUploadedFiles() {
-      const list = document.getElementById(`uploaded-files-list`);
-      if (!list) return;
-
-      if (appState.uploadedFiles.length === 0) {
-        list.innerHTML = ``;
-        return;
-      }
-
-      list.innerHTML = appState.uploadedFiles.map((file, idx) => `
-        <span class="file-pill">
-          <i data-lucide="file-text" aria-hidden="true"></i>
-          <span>${file.name} (${file.sizeLabel})</span>
-          <button type="button" class="file-remove-btn" aria-label="Remove file ${file.name}" onclick="removeUploadedFile(${idx})">×</button>
-        </span>
-      `).join(``);
-      refreshIcons();
-    }
-
-    function renderLiveSummary() {
-      const box = document.getElementById(`live-summary-content`);
-      if (!box) return;
-      const d = appState.draft;
-      const filesText = appState.uploadedFiles.length > 0
-        ? `${appState.uploadedFiles.length}টি ডকুমেন্ট সংযুক্ত`
-        : `কোনো ফাইল সংযুক্ত নয়`;
-
-      box.innerHTML = `
-        <div><strong>রোগীর নাম:</strong> ${d.name || `উল্লেখ করা হয়নি`}</div>
-        <div><strong>ফোন:</strong> ${d.phone || `উল্লেখ করা হয়নি`}</div>
-        <div><strong>হোয়াটসঅ্যাপ:</strong> ${d.whatsapp || `উল্লেখ করা হয়নি`}</div>
-        <div><strong>গন্তব্য / হাসপাতাল:</strong> ${d.hub}</div>
-        <div><strong>সেবার ধরন:</strong> ${d.service}</div>
-        <div><strong>সংযুক্ত ফাইল:</strong> ${filesText}</div>
-      `;
     }
 
     /* --- Interactive Handlers (Hoisted Function Declarations) --- */
@@ -2734,6 +3182,7 @@
       const htmlEl = document.documentElement;
       htmlEl.lang = lang;
       htmlEl.dir = `ltr`;
+      document.title = I18N[lang].siteTitle;
 
       [`bn`, `en`].forEach(code => {
         const btn = document.getElementById(`lang-${code}`);
@@ -2745,9 +3194,24 @@
         const key = el.getAttribute(`data-i18n`);
         if (key && dict[key]) el.textContent = dict[key];
       });
+      document.querySelectorAll(`[data-i18n-placeholder]`).forEach(el => {
+        const key = el.getAttribute(`data-i18n-placeholder`);
+        if (key && dict[key]) el.setAttribute(`placeholder`, dict[key]);
+      });
+      document.querySelectorAll(`[data-i18n-aria-label]`).forEach(el => {
+        const key = el.getAttribute(`data-i18n-aria-label`);
+        if (key && dict[key]) el.setAttribute(`aria-label`, dict[key]);
+      });
+      const menuButton = document.getElementById(`mobile-menu-toggle`);
+      if (menuButton) {
+        const labelKey = menuButton.getAttribute(`aria-expanded`) === `true` ? `menuCloseLabel` : `menuOpenLabel`;
+        menuButton.setAttribute(`aria-label`, dict[labelKey]);
+      }
 
       renderServices();
-      persistState();
+      renderHospitals();
+      renderPackages();
+      renderStories();
     }
 
     function filterServices(cat, btn) {
@@ -2782,36 +3246,13 @@
 
     function bookSelectedHospital() {
       const h = HOSPITALS.find(item => item.id === appState.selectedHospitalId);
-      const select = document.getElementById(`preferred-hub`);
-      if (h && select) {
-        let matched = false;
-        for (let i = 0; i < select.options.length; i++) {
-          if (select.options[i].value.toLowerCase().includes(h.nameEn.split(` `)[0].toLowerCase())) {
-            select.selectedIndex = i;
-            matched = true;
-            break;
-          }
-        }
-        if (!matched) {
-          select.value = h.hub === `thailand` ? `থাইল্যান্ড — ব্যাংকক হাব` : `চায়না — গুয়াংজু ও কুংমিং হাব`;
-        }
-        const notes = document.getElementById(`medical-notes`);
-        if (notes && !notes.value.includes(h.nameEn)) {
-          notes.value = `পছন্দের হাসপাতাল: ${h.nameEn} (${h.city})\n` + notes.value;
-        }
-        updateLiveDraft();
-      }
+      if (!h) return;
+      appState.requestedHospitalId = h.id;
+      appState.selectedPackageId = ``;
+      document.getElementById(`preferred-hub`).value = h.hub;
+      document.getElementById(`service-type`).value = `consultancy`;
       const booking = document.getElementById(`booking-section`);
       if (booking) booking.scrollIntoView({ behavior: `smooth` });
-    }
-
-    function selectJourneyStep(index, btn) {
-      appState.journeyStep = index;
-      if (btn && btn.parentElement) {
-        btn.parentElement.querySelectorAll(`.journey-step-btn`).forEach(b => b.setAttribute(`aria-selected`, `false`));
-        btn.setAttribute(`aria-selected`, `true`);
-      }
-      renderJourneyStep();
     }
 
     function filterStories(cat, btn) {
@@ -2823,214 +3264,187 @@
       renderStories();
     }
 
-    function selectServiceAndScroll(serviceName) {
+    function selectServiceAndScroll(serviceId) {
       const sel = document.getElementById(`service-type`);
-      if (sel) {
-        for (let i = 0; i < sel.options.length; i++) {
-          if (sel.options[i].value === serviceName || sel.options[i].text.includes(serviceName)) {
-            sel.selectedIndex = i;
-            break;
-          }
-        }
-        updateLiveDraft();
-      }
+      if (sel) sel.value = serviceId;
+      appState.selectedPackageId = ``;
+      appState.requestedHospitalId = ``;
       const target = document.getElementById(`booking-section`);
       if (target) target.scrollIntoView({ behavior: `smooth` });
     }
 
-    function selectPackageForBooking(pkgTitle) {
+    function selectPackageForBooking(packageId) {
+      const pkg = PACKAGES.find(item => item.id === packageId);
+      if (!pkg) return;
+      appState.selectedPackageId = pkg.id;
+      appState.requestedHospitalId = ``;
       const sel = document.getElementById(`service-type`);
-      if (sel) sel.value = `হেলথ প্যাকেজ ও ডায়াগনস্টিক প্রমোশন`;
-      const notes = document.getElementById(`medical-notes`);
-      if (notes) notes.value = `নির্বাচিত প্যাকেজ: ${pkgTitle}\n` + notes.value;
-      updateLiveDraft();
+      if (sel) sel.value = pkg.id === `pkg-air-icu` ? `air-ambulance` : `consultancy`;
       const target = document.getElementById(`booking-section`);
       if (target) target.scrollIntoView({ behavior: `smooth` });
     }
 
-    function triggerFilePicker() {
-      const input = document.getElementById(`medical-files`);
-      if (input) input.click();
+    function validateContactPhone() {
+      const input = document.getElementById(`patient-phone`);
+      const error = document.getElementById(`phone-error`);
+      if (!input || !error) return false;
+
+      const value = input.value.trim().replace(/[\s()-]/g, ``);
+      const valid = !value || /^(?:\+?880)?0?1[3-9]\d{8}$/.test(value);
+      input.setCustomValidity(value && !valid ? I18N[appState.lang].bookingPhoneError : ``);
+      input.setAttribute(`aria-invalid`, value && !valid ? `true` : `false`);
+      error.textContent = value && !valid ? I18N[appState.lang].bookingPhoneError : ``;
+      return valid;
     }
 
-    function handleDragOver(e) {
-      e.preventDefault();
-      const zone = document.getElementById(`file-drop-zone`);
-      if (zone) zone.classList.add(`dragover`);
-    }
-
-    function handleDragLeave(e) {
-      e.preventDefault();
-      const zone = document.getElementById(`file-drop-zone`);
-      if (zone) zone.classList.remove(`dragover`);
-    }
-
-    function handleFileDrop(e) {
-      e.preventDefault();
-      const zone = document.getElementById(`file-drop-zone`);
-      if (zone) zone.classList.remove(`dragover`);
-      if (e.dataTransfer && e.dataTransfer.files) {
-        handleFileSelection(e.dataTransfer.files);
-      }
-    }
-
-    function handleFileSelection(fileList) {
-      if (!fileList || fileList.length === 0) return;
-      for (let i = 0; i < fileList.length; i++) {
-        const f = fileList[i];
-        const kb = Math.max(1, Math.round(f.size / 1024));
-        const sizeLabel = kb >= 1024 ? `${(kb / 1024).toFixed(1)} MB` : `${kb} KB`;
-        appState.uploadedFiles.push({
-          name: f.name,
-          sizeLabel: sizeLabel
-        });
-      }
-      renderUploadedFiles();
-      renderLiveSummary();
-      persistState();
-    }
-
-    function removeUploadedFile(idx) {
-      appState.uploadedFiles.splice(idx, 1);
-      renderUploadedFiles();
-      renderLiveSummary();
-      persistState();
-    }
-
-    function updateLiveDraft() {
-      const nameEl = document.getElementById(`patient-name`);
-      const phoneEl = document.getElementById(`patient-phone`);
-      const waEl = document.getElementById(`patient-whatsapp`);
-      const hubEl = document.getElementById(`preferred-hub`);
-      const srvEl = document.getElementById(`service-type`);
-      const notesEl = document.getElementById(`medical-notes`);
-
-      appState.draft = {
-        name: nameEl ? nameEl.value.trim() : ``,
-        phone: phoneEl ? phoneEl.value.trim() : ``,
-        whatsapp: waEl ? waEl.value.trim() : ``,
-        hub: hubEl ? hubEl.value : ``,
-        service: srvEl ? srvEl.value : ``,
-        notes: notesEl ? notesEl.value.trim() : ``
-      };
-      renderLiveSummary();
-      persistState();
-    }
-
-    function handleBookingSubmit(e) {
-      e.preventDefault();
-      updateLiveDraft();
-      const banner = document.getElementById(`form-status-banner`);
-      if (!banner) return;
-
-      const d = appState.draft;
-      if (!d.name || !d.phone) {
-        banner.className = `form-status-banner visible error`;
-        banner.textContent = `অনুগ্রহ করে রোগীর পূর্ণ নাম এবং যোগাযোগের ফোন নম্বর প্রদান করুন, যাতে আমাদের ডিসপ্যাচ টিম কল করতে পারে।`;
-        return;
-      }
-
-      const fileCount = appState.uploadedFiles.length;
-      banner.className = `form-status-banner visible success`;
-      banner.textContent = `ধন্যবাদ, ${d.name}। আপনার "${d.service}" অনুরোধ এবং ${fileCount}টি মেডিকেল ডকুমেন্ট তথ্য সংরক্ষিত হয়েছে। দ্রুত সহায়তার জন্য কল করুন: +88 01711 980949 অথবা +88 01922 330088।`;
-      persistState();
-
-      const files = appState.uploadedFiles.map(file => `${file.name} (${file.sizeLabel})`).join(`, `) || `None`;
-      const message = [
-        `Hello AirX Aviation, I want to request a medical travel service.`,
-        `Patient Name: ${d.name}`,
-        `Phone: ${d.phone}`,
-        `WhatsApp: ${d.whatsapp || `Not provided`}`,
-        `Preferred Hub/Hospital: ${d.hub}`,
-        `Service: ${d.service}`,
-        `Medical Notes: ${d.notes || `None`}`,
-        `Document Metadata: ${files}`
-      ].join(`\n`);
-      window.open(`https://wa.me/8801711980949?text=${encodeURIComponent(message)}`, `_blank`, `noopener,noreferrer`);
-    }
-
-    function resetBookingForm(btn) {
-      if (btn && btn.dataset.armed !== `true`) {
-        btn.dataset.armed = `true`;
-        const span = btn.querySelector(`span`);
-        if (span) span.textContent = `নিশ্চিত করতে পুনরায় ক্লিক করুন`;
-        setTimeout(() => {
-          btn.dataset.armed = `false`;
-          const s = btn.querySelector(`span`);
-          if (s) s.textContent = `ফর্ম রিসেট করুন`;
-        }, 3500);
-        return;
-      }
-      if (btn) {
-        btn.dataset.armed = `false`;
-        const span = btn.querySelector(`span`);
-        if (span) span.textContent = `ফর্ম রিসেট করুন`;
-      }
+    function submitBooking(channel, whatsappNumber) {
       const form = document.getElementById(`booking-form`);
-      if (form) form.reset();
-      appState.uploadedFiles = [];
-      appState.draft = {
-        name: ``,
-        phone: ``,
-        whatsapp: ``,
-        hub: `থাইল্যান্ড — ব্যাংকক হাব`,
-        service: `ইমার্জেন্সি এয়ার অ্যাম্বুলেন্স`,
-        notes: ``
-      };
+      const phoneInput = document.getElementById(`patient-phone`);
       const banner = document.getElementById(`form-status-banner`);
-      if (banner) banner.className = `form-status-banner`;
-      renderUploadedFiles();
-      renderLiveSummary();
-      persistState();
+      if (!form || !phoneInput || !banner) return;
+      if (!validateContactPhone() || !form.reportValidity()) return;
+
+      const service = document.getElementById(`service-type`);
+      const destination = document.getElementById(`preferred-hub`);
+      const hospital = HOSPITALS.find(item => item.id === appState.requestedHospitalId);
+      const pkg = PACKAGES.find(item => item.id === appState.selectedPackageId);
+      const english = appState.lang === `en`;
+      const serviceName = service.options[service.selectedIndex].text;
+      const destinationName = destination.options[destination.selectedIndex].text;
+      const hospitalName = hospital ? (english ? hospital.nameEn : hospital.nameBn) : ``;
+      const packageName = pkg ? (english ? pkg.title : pkg.titleBn) : ``;
+      const message = english
+        ? [
+            `Hello AirX Aviation, I would like to ask about medical travel support.`,
+            `Contact number: ${phoneInput.value.trim()}`,
+            `Preferred destination: ${destinationName}`,
+            `Support needed: ${serviceName}`,
+            hospitalName ? `Hospital: ${hospitalName}` : ``,
+            packageName ? `Package: ${packageName}` : ``
+          ].filter(Boolean).join(`\n`)
+        : [
+            `আসসালামু আলাইকুম, AirX Aviation-এর মেডিকেল ট্রাভেল সহায়তা সম্পর্কে জানতে চাই।`,
+            `যোগাযোগের নম্বর: ${phoneInput.value.trim()}`,
+            `পছন্দের গন্তব্য: ${destinationName}`,
+            `প্রয়োজনীয় সহায়তা: ${serviceName}`,
+            hospitalName ? `হাসপাতাল: ${hospitalName}` : ``,
+            packageName ? `প্যাকেজ: ${packageName}` : ``
+          ].filter(Boolean).join(`\n`);
+
+      banner.className = `form-status-banner visible success`;
+      banner.textContent = I18N[appState.lang].bookingSent;
+
+      if (channel === `whatsapp` && /^\d{10,15}$/.test(whatsappNumber || ``)) {
+        window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, `_blank`, `noopener,noreferrer`);
+      } else if (channel === `email`) {
+        const subject = encodeURIComponent(english ? `AirX Aviation inquiry` : `AirX Aviation সম্পর্কে জানতে চাই`);
+        window.location.href = `mailto:airxaviation1@gmail.com?subject=${subject}&body=${encodeURIComponent(message)}`;
+      } else {
+        banner.className = `form-status-banner visible error`;
+        banner.textContent = I18N[appState.lang].bookingChannelError;
+      }
     }
 
     function downloadBookingBrief() {
-      updateLiveDraft();
-      const d = appState.draft;
-      const files = appState.uploadedFiles.map(f => `- ${f.name} (${f.sizeLabel})`).join(`\n`) || `- None`;
-      const content = [
-        `AirX Aviation — Medical Tourism & Air Ambulance Request Brief`,
-        `Fly Beyond Boundaries | Worldwide Travel Solutions for a Better Tomorrow`,
-        `--------------------------------------------------------------`,
-        `Patient Name: ${d.name || `Not provided`}`,
-        `Phone: ${d.phone || `Not provided`}`,
-        `WhatsApp: ${d.whatsapp || `Not provided`}`,
-        `Preferred Hub / Hospital: ${d.hub}`,
-        `Service Requested: ${d.service}`,
-        `Medical Notes: ${d.notes || `None`}`,
-        `Attached Document Metadata:\n${files}`,
-        `--------------------------------------------------------------`,
-        `Head Office: Nahar Monjil, 5/3, East Tejturi Bazar, Tejgaon, Dhaka-1215`,
-        `Hotline: +88 01711 980949 | +88 01922 330088`,
-        `Email: airxaviation1@gmail.com`
-      ].join(`\n`);
-
-      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
-        window.notebookAppApi.triggerFileDownload({
-          content: content,
-          contentType: `text/plain`,
-          encoding: `UTF-8`,
-          filename: `AirX_Aviation_Medical_Brief.txt`
-        });
+      const phone = document.getElementById(`patient-phone`)?.value.trim();
+      const destination = document.getElementById(`preferred-hub`);
+      const service = document.getElementById(`service-type`);
+      const english = appState.lang === `en`;
+      const destinationName = destination?.options[destination.selectedIndex]?.text || (english ? `Not selected` : `নির্বাচন করা হয়নি`);
+      const serviceName = service?.options[service.selectedIndex]?.text || (english ? `Not selected` : `নির্বাচন করা হয়নি`);
+      const lines = english
+        ? [
+            `AirX Aviation — Medical Travel Brief`,
+            `Contact number: ${phone || `Not provided`}`,
+            `Preferred destination: ${destinationName}`,
+            `Support needed: ${serviceName}`,
+            `Dhaka office: Nahar Monjil, 5/3, East Tejturi Bazar, Tejgaon, Dhaka-1215, Bangladesh`,
+            `WhatsApp: +880 1711-980949 / +880 1922-330088`,
+            `Email: airxaviation1@gmail.com`,
+            `Privacy: Do not include medical reports or sensitive health details in this brief.`
+          ]
+        : [
+            `AirX Aviation — মেডিকেল ট্রাভেল ব্রিফ`,
+            `যোগাযোগের নম্বর: ${phone || `দেওয়া হয়নি`}`,
+            `পছন্দের গন্তব্য: ${destinationName}`,
+            `প্রয়োজনীয় সহায়তা: ${serviceName}`,
+            `ঢাকা অফিস: Nahar Monjil, 5/3, East Tejturi Bazar, Tejgaon, Dhaka-1215, Bangladesh`,
+            `WhatsApp: +880 1711-980949 / +880 1922-330088`,
+            `ইমেইল: airxaviation1@gmail.com`,
+            `গোপনীয়তা: এই ব্রিফে মেডিকেল রিপোর্ট বা সংবেদনশীল স্বাস্থ্যতথ্য যুক্ত করবেন না।`
+          ];
+      const banner = document.getElementById(`form-status-banner`);
+      if (typeof Blob !== `function` || typeof URL.createObjectURL !== `function`) {
+        if (banner) {
+          banner.className = `form-status-banner visible error`;
+          banner.textContent = I18N[appState.lang].downloadUnavailable;
+        }
+        return;
       }
-      showToast(`রিকোয়েস্ট সামারি ফাইল ডাউনলোড প্রস্তুত হয়েছে`);
+
+      let url = ``;
+      let link = null;
+      let downloadStarted = false;
+      try {
+        const file = new Blob([`\uFEFF${lines.join(`\r\n`)}\r\n`], { type: `text/plain;charset=utf-8` });
+        url = URL.createObjectURL(file);
+        link = document.createElement(`a`);
+        link.href = url;
+        link.download = `AirX_Aviation_Medical_Brief.txt`;
+        link.hidden = true;
+        document.body.appendChild(link);
+        link.click();
+        downloadStarted = true;
+      } catch (error) {
+        console.error(`Unable to download the medical brief.`, error);
+        if (banner) {
+          banner.className = `form-status-banner visible error`;
+          banner.textContent = I18N[appState.lang].downloadUnavailable;
+        }
+      } finally {
+        link?.remove();
+        if (url) window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      if (downloadStarted && banner) {
+        banner.className = `form-status-banner visible success`;
+        banner.textContent = I18N[appState.lang].briefDownloaded;
+      }
     }
 
-    function copyContact(text) {
-      if (navigator.clipboard && typeof navigator.clipboard.writeText === `function`) {
-        navigator.clipboard.writeText(text).catch(() => {});
-      }
-      showToast(`কপি করা হয়েছে: ${text}`);
+    function toggleMobileMenu() {
+      const header = document.querySelector(`.site-header`);
+      const button = document.getElementById(`mobile-menu-toggle`);
+      if (!header || !button) return;
+      const isOpen = button.getAttribute(`aria-expanded`) === `true`;
+      const open = !isOpen;
+      header.classList.toggle(`menu-open`, open);
+      button.setAttribute(`aria-expanded`, String(open));
+      button.setAttribute(`aria-label`, I18N[appState.lang][open ? `menuCloseLabel` : `menuOpenLabel`]);
     }
 
-    function showToast(msg) {
-      const toast = document.getElementById(`toast-banner`);
-      if (!toast) return;
-      toast.textContent = msg;
-      toast.classList.add(`show`);
-      setTimeout(() => {
-        toast.classList.remove(`show`);
-      }, 2600);
+    function closeMobileMenu() {
+      const header = document.querySelector(`.site-header`);
+      const button = document.getElementById(`mobile-menu-toggle`);
+      if (!header || !button) return;
+      header.classList.remove(`menu-open`);
+      button.setAttribute(`aria-expanded`, `false`);
+      button.setAttribute(`aria-label`, I18N[appState.lang].menuOpenLabel);
+    }
+
+    function initializeBrandLogos() {
+      document.querySelectorAll(`.brand-logo`).forEach(logo => {
+        const wrapper = logo.closest(`.brand-lockup, .footer-brand-lockup`);
+        if (!wrapper) return;
+        const updateState = () => {
+          wrapper.classList.add(logo.naturalWidth > 0 ? `logo-ready` : `logo-missing`);
+        };
+        if (logo.complete) updateState();
+        else {
+          logo.addEventListener(`load`, updateState, { once: true });
+          logo.addEventListener(`error`, updateState, { once: true });
+        }
+      });
     }
 
     function refreshIcons() {
@@ -3039,81 +3453,62 @@
       }
     }
 
-    /* --- State Persistence via notebookAppApi (No binary/base64 payloads) --- */
-    async function persistState() {
-      if (!window.notebookAppApi || typeof window.notebookAppApi.setAppState !== `function`) return;
-      try {
-        await window.notebookAppApi.setAppState({
-          lang: appState.lang,
-          selectedHospitalId: appState.selectedHospitalId,
-          journeyStep: appState.journeyStep,
-          uploadedFiles: appState.uploadedFiles,
-          draft: appState.draft
-        });
-      } catch (err) {
-        /* Silent fallback in standalone preview */
-      }
-    }
-
-    async function initApp() {
+    function initApp() {
+      initializeBrandLogos();
       renderServices();
       renderHospitals();
-      renderJourneyStep();
       renderPackages();
       renderStories();
-      renderUploadedFiles();
-      renderLiveSummary();
       refreshIcons();
-
-      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
-        try {
-          const saved = await window.notebookAppApi.getAppState();
-          if (saved) {
-            if (saved.selectedHospitalId) appState.selectedHospitalId = saved.selectedHospitalId;
-            if (typeof saved.journeyStep === `number`) appState.journeyStep = saved.journeyStep;
-            if (Array.isArray(saved.uploadedFiles)) appState.uploadedFiles = saved.uploadedFiles;
-            if (saved.draft) {
-              appState.draft = saved.draft;
-              const nameEl = document.getElementById(`patient-name`);
-              const phoneEl = document.getElementById(`patient-phone`);
-              const waEl = document.getElementById(`patient-whatsapp`);
-              const hubEl = document.getElementById(`preferred-hub`);
-              const srvEl = document.getElementById(`service-type`);
-              const notesEl = document.getElementById(`medical-notes`);
-              if (nameEl) nameEl.value = saved.draft.name || ``;
-              if (phoneEl) phoneEl.value = saved.draft.phone || ``;
-              if (waEl) waEl.value = saved.draft.whatsapp || ``;
-              if (hubEl && saved.draft.hub) hubEl.value = saved.draft.hub;
-              if (srvEl && saved.draft.service) srvEl.value = saved.draft.service;
-              if (notesEl) notesEl.value = saved.draft.notes || ``;
-            }
-            if (saved.lang && saved.lang !== `bn`) {
-              setLanguage(saved.lang);
-            }
-            renderHospitals();
-            renderJourneyStep();
-            renderUploadedFiles();
-            renderLiveSummary();
+      document.addEventListener(`keydown`, event => {
+        if (event.key === `Escape`) {
+          const button = document.getElementById(`mobile-menu-toggle`);
+          if (button?.getAttribute(`aria-expanded`) === `true`) {
+            closeMobileMenu();
+            button.focus();
           }
-        } catch (err) {
-          /* Ignore load error */
         }
-      }
+      });
+      document.addEventListener(`click`, event => {
+        const header = document.querySelector(`.site-header`);
+        if (header?.classList.contains(`menu-open`) && !header.contains(event.target)) closeMobileMenu();
+      });
+      window.addEventListener(`resize`, () => {
+        if (window.innerWidth >= 768) closeMobileMenu();
+      });
 
-      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
-        window.notebookAppApi.notifyAppReady();
+      if (`IntersectionObserver` in window) {
+        const reveals = document.querySelectorAll(`.reveal`);
+        document.body.classList.add(`motion-ready`);
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add(`is-visible`);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+        reveals.forEach(element => observer.observe(element));
       }
     }
 
     document.addEventListener(`DOMContentLoaded`, initApp);
   </script>
-  <div class="floating-contact" aria-label="Quick contact">
-    <a href="https://wa.me/8801711980949?text=Hello%20AirX%20Aviation%2C%20I%20need%20an%20appointment." target="_blank" rel="noopener" aria-label="WhatsApp AirX Aviation">
-      <i data-lucide="message-circle" aria-hidden="true"></i>
+  <div class="floating-contact" aria-label="Quick actions" data-i18n-aria-label="quickActionsAria">
+    <a href="https://wa.me/8801711980949" class="dock-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp AirX Aviation" data-i18n-aria-label="dockWhatsApp">
+      <i data-lucide="message-circle" aria-hidden="true"></i><span data-i18n="dockWhatsApp">WhatsApp</span>
     </a>
-    <a href="mailto:airxaviation1@gmail.com?subject=AirX%20Aviation%20Inquiry" aria-label="Email AirX Aviation">
-      <i data-lucide="mail" aria-hidden="true"></i>
+    <a href="tel:+8801711980949" class="dock-call" aria-label="Call AirX Aviation" data-i18n-aria-label="dockCall">
+      <i data-lucide="phone" aria-hidden="true"></i><span data-i18n="dockCall">Call Now</span>
     </a>
   </div>
+  <nav class="mobile-action-bar" aria-label="Quick actions" data-i18n-aria-label="quickActionsAria">
+    <a class="mobile-call" href="tel:+8801711980949" aria-label="Call AirX Aviation" data-i18n-aria-label="dockCall">
+      <i data-lucide="phone" aria-hidden="true"></i><span data-i18n="dockCall">এখনই কল</span>
+    </a>
+    <a class="mobile-whatsapp" href="https://wa.me/8801711980949" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp AirX Aviation" data-i18n-aria-label="dockWhatsApp">
+      <i data-lucide="message-circle" aria-hidden="true"></i><span data-i18n="dockWhatsApp">WhatsApp</span>
+    </a>
+  </nav>
 </body>
 </html>
