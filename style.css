@@ -81,6 +81,20 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   transform: translateX(-50%);
 }
 
+.home-page .site-header {
+  top: 0;
+  border-color: rgb(255 255 255 / .35);
+  background: rgb(255 255 255 / .25);
+  box-shadow: 0 8px 32px rgb(15 23 42 / .12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.home-page .primary-nav a {
+  color: #0f172a;
+  text-shadow: 0 1px 2px rgb(255 255 255 / .85);
+}
+
 .header-inner {
   display: flex;
   align-items: center;
@@ -225,14 +239,14 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   margin: 0 auto;
   padding: 0 0 24px;
   border: 0;
-  border-radius: 0;
+  border-radius: 0 0 42px 42px;
   background-color: #d7eff2;
-  background-image: url("assets/hero-bg.jpg");
-  background-position: center bottom;
+  background-image: url("assets/hero-cover.jpg");
+  background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: scroll;
-  box-shadow: none;
+  box-shadow: 0 18px 35px -10px rgba(0, 50, 120, 0.25);
 }
 .hero-section::before {
   position: absolute;
@@ -240,16 +254,18 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   inset: 0;
   content: "";
   pointer-events: none;
-  background: linear-gradient(90deg, rgb(255 255 255 / .75) 0%, rgb(255 255 255 / .35) 45%, rgb(255 255 255 / .02) 100%);
+  background: linear-gradient(90deg, rgb(255 255 255 / .92) 0%, rgb(255 255 255 / .78) 28%, rgb(255 255 255 / .46) 45%, transparent 69%);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 91%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 91%);
 }
 .hero-inner {
   position: relative;
   z-index: 1;
   isolation: isolate;
   display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(280px, .72fr);
-  align-items: center;
-  gap: clamp(32px, 5vw, 72px);
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 0;
   width: 100%;
   min-height: 540px;
   margin: 0 auto;
@@ -258,10 +274,12 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 .hero-copy { position: relative; z-index: 1; max-width: 700px; }
 
 .service-badge {
-  display: inline-flex;
+  display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
+  width: fit-content;
   max-width: 100%;
   margin: 0 0 24px;
   padding: 8px 13px;
@@ -274,6 +292,7 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   font-size: clamp(.72rem, 1.2vw, .84rem);
   font-weight: 700;
   line-height: 1.5;
+  text-align: center;
 }
 
 .service-badge-item { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
@@ -282,8 +301,6 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 .icon-tourism { color: #059669; animation-delay: .4s; }
 .icon-visa { color: #4f46e5; animation-delay: .8s; }
 .icon-medical { color: #dc2626; animation-delay: 1.2s; }
-.service-badge-separator { color: #84918a; }
-
 .hero-title {
   display: grid;
   max-width: 670px;
@@ -306,11 +323,6 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 .hero-emergency-button { border: 1px solid #dc2626; color: #b91c1c; background: rgb(255 255 255 / .9); box-shadow: 0 10px 24px rgb(220 38 38 / .12); }
 .hero-emergency-button svg { width: 18px; height: 18px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; }
 .hero-emergency-button:hover { background: #fff5f5; box-shadow: 0 12px 28px rgb(220 38 38 / .18); }
-
-.hero-image-wrap { position: relative; z-index: 1; width: min(100%, 258.75px); max-height: 460px; aspect-ratio: 9 / 16; justify-self: center; overflow: hidden; border: 1px solid rgb(255 255 255 / .45); border-radius: 20px; background: rgb(255 255 255 / .25); box-shadow: 0 20px 40px rgb(0 50 100 / .15); backdrop-filter: blur(12px); }
-.hero-video { display: block; width: 100%; height: 100%; border-radius: 20px; object-fit: cover; object-position: center; transform: scale(1.03); transform-origin: center; }
-.hero-brand-watermark { position: absolute; z-index: 10; right: 12px; bottom: 10px; display: block; width: 130px; height: auto; max-height: none; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; opacity: .92; backdrop-filter: none; -webkit-backdrop-filter: none; filter: drop-shadow(0 2px 6px rgb(0 0 0 / .25)); object-fit: contain; }
-.hero-image-wrap::after { position: absolute; inset: 0; content: ""; border: 1px solid rgb(30 32 34 / .09); border-radius: inherit; pointer-events: none; }
 
 .pillars-section { padding: 80px 0 102px; border-top: 1px solid rgb(228 233 230 / .8); background: linear-gradient(180deg, rgb(245 248 246 / .72), rgb(255 255 255 / .92)); }
 .section-inner, .contact-close-inner, .footer-main, .footer-bottom { width: min(var(--page-width), calc(100% - 48px)); margin: 0 auto; }
@@ -484,13 +496,13 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 
 @media (max-width: 1020px) {
   .header-inner { gap: 16px; }
-  .hero-inner { grid-template-columns: minmax(0, 1fr) minmax(250px, .72fr); gap: 32px; min-height: 540px; padding: 92px 44px 70px; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 0; min-height: 540px; padding: 92px 44px 70px; }
   .hero-title { font-size: clamp(1.9rem, 4vw, 2.8rem); }
 }
 
 @media (max-width: 760px) {
   html { scroll-padding-top: 76px; }
-  .site-header { top: 10px; }
+  .home-page .site-header { top: 0; }
   .header-inner { min-height: 68px; gap: 4px; padding: 6px; }
   .site-header .brand img.brand-logo { width: auto; height: 46px; max-width: 96px; max-height: 46px; }
   .brand-copy strong { font-size: .91rem; }
@@ -498,13 +510,16 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   .primary-nav { display: none; }
   .header-actions { gap: 5px; margin-left: auto; }
   .mobile-navigation[open] .mobile-menu-panel { animation: menu-enter .18s ease-out both; }
-  .hero-section { min-height: 0; aspect-ratio: auto; padding: 0 0 52px; border-radius: 0; background-position: center bottom; background-size: cover; }
-  .hero-section::before { background: linear-gradient(180deg, rgb(255 255 255 / .88) 0%, rgb(255 255 255 / .8) 34%, rgb(255 255 255 / .42) 62%, rgb(255 255 255 / .08) 100%); }
-  .hero-inner { grid-template-columns: 1fr; width: 100%; min-height: 0; gap: 28px; padding: 90px 22px 24px; }
+  .hero-section { min-height: clamp(680px, 100vh, 900px); min-height: clamp(680px, 100svh, 900px); aspect-ratio: auto; padding: 0; border-radius: 0 0 30px 30px; background-position: 52% center; background-size: cover; }
+  .hero-section::before {
+    background: linear-gradient(90deg, rgb(255 255 255 / .94) 0%, rgb(255 255 255 / .84) 48%, rgb(255 255 255 / .68) 78%, rgb(255 255 255 / .55) 90%, transparent 100%);
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 68%, transparent 94%);
+    mask-image: linear-gradient(180deg, #000 0%, #000 68%, transparent 94%);
+  }
+  .hero-inner { grid-template-columns: 1fr; align-items: start; width: 100%; min-height: clamp(680px, 100vh, 900px); min-height: clamp(680px, 100svh, 900px); gap: 28px; padding: 90px 22px 24px; }
   .hero-title { max-width: 620px; font-size: clamp(1.9rem, 8vw, 2.45rem); }
   .hero-description { margin-top: 17px; }
   .hero-actions { gap: 15px; margin-top: 23px; }
-  .hero-image-wrap { width: min(100%, 258.75px); margin: 0 auto; }
   .pillars-section { padding: 60px 0 70px; }
   .section-inner, .contact-close-inner, .footer-main, .footer-bottom { width: min(100% - 36px, var(--page-width)); }
   .section-heading { display: block; margin-bottom: 24px; }
@@ -555,7 +570,7 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   .header-whatsapp span { display: none; }
   .header-whatsapp { width: 38px; min-width: 38px; }
   .header-whatsapp svg { flex: 0 0 auto; }
-  .service-badge { gap: 7px; padding: 7px 10px; font-size: .69rem; }
+  .service-badge { gap: 4px; padding: 7px 10px; font-size: .69rem; }
   .hero-inner { width: 100%; padding: 90px 17px 20px; }
   .hero-title { font-size: clamp(1.9rem, 8vw, 2.2rem); }
   .hero-actions { align-items: flex-start; flex-direction: column; }
