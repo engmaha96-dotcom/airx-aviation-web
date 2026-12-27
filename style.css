@@ -126,6 +126,20 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   object-fit: contain;
 }
 
+.brand span.beta-badge {
+  font-size: 0.38rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  padding: 1px 4px;
+  border-radius: 999px;
+  color: var(--green-deep);
+  background: var(--green-pale);
+  border: 1px solid #ccebdc;
+  line-height: 1;
+  white-space: nowrap;
+  align-self: flex-start;
+}
+
 .brand img.brand-logo {
   width: auto;
   height: 56px;
@@ -404,6 +418,15 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 .service-hero { padding-bottom: 60px; }
 .service-hero .service-page-inner { grid-template-columns: minmax(0, 1fr) minmax(300px, .82fr); }
 .service-hero .service-page-image { height: min(44vw, 430px); }
+.hero-with-nav { padding-top: 110px; }
+
+@media (max-width: 1020px) {
+  .hero-with-nav { padding-top: 120px; }
+}
+
+@media (max-width: 760px) {
+  .hero-with-nav { padding-top: 140px; }
+}
 .content-section { padding: 64px 0; }
 .content-section:nth-of-type(even) { background: rgb(245 248 246 / .78); }
 .content-container { width: min(var(--page-width), calc(100% - 48px)); margin: 0 auto; }
@@ -507,6 +530,7 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   .site-header .brand img.brand-logo { width: auto; height: 46px; max-width: 96px; max-height: 46px; }
   .brand-copy strong { font-size: .91rem; }
   .brand-copy small { font-size: .59rem; }
+  .service-page.hero-with-nav { padding-top: 140px; }
   .primary-nav { display: none; }
   .header-actions { gap: 5px; margin-left: auto; }
   .mobile-navigation[open] .mobile-menu-panel { animation: menu-enter .18s ease-out both; }
